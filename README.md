@@ -13,7 +13,7 @@ system works, broken down by party and by policy domain.
 - It is **not** a vote-eligibility test and gives no advice on who to vote for.
 
 Everything runs in the browser. There is no backend, no deployment, no
-analytics, no accounts, and no browser storage. State resets on refresh.
+analytics, no accounts, and no browser storage. State resets on refresh. But this is subject to change.
 
 ## Running locally
 
