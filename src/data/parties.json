@@ -1,0 +1,77 @@
+{
+  "_note": "Nine parties represented in the Storting for 2025–2029, confirmed against stortinget.no/partigruppene and snl.no/Stortingsvalget_2025 (seat totals as of the final valgoppgjør; sum = 169). Hex colors are CONVENTIONAL values widely used by Norwegian media/Wikipedia for these parties; they are NOT values the parties register in any single authoritative public registry. Confirm against each party's own brand/visual-profile guidelines before shipping to production UI.",
+  "parties": [
+    {
+      "id": "ap",
+      "name_no": "Arbeiderpartiet",
+      "short_no": "Ap",
+      "ideology_no": "sosialdemokrati",
+      "seats_2025_2029": 53,
+      "color": "#E3000F"
+    },
+    {
+      "id": "frp",
+      "name_no": "Fremskrittspartiet",
+      "short_no": "FrP",
+      "ideology_no": "liberalistisk / høyrepopulistisk",
+      "seats_2025_2029": 47,
+      "color": "#005799"
+    },
+    {
+      "id": "h",
+      "name_no": "Høyre",
+      "short_no": "H",
+      "ideology_no": "konservatisme / liberalkonservatisme",
+      "seats_2025_2029": 24,
+      "color": "#0065F1"
+    },
+    {
+      "id": "sv",
+      "name_no": "Sosialistisk Venstreparti",
+      "short_no": "SV",
+      "ideology_no": "sosialisme",
+      "seats_2025_2029": 9,
+      "color": "#C5306B"
+    },
+    {
+      "id": "sp",
+      "name_no": "Senterpartiet",
+      "short_no": "Sp",
+      "ideology_no": "sentrum / agrarisme",
+      "seats_2025_2029": 9,
+      "color": "#00843D"
+    },
+    {
+      "id": "r",
+      "name_no": "Rødt",
+      "short_no": "R",
+      "ideology_no": "sosialisme",
+      "seats_2025_2029": 9,
+      "color": "#900000"
+    },
+    {
+      "id": "mdg",
+      "name_no": "Miljøpartiet De Grønne",
+      "short_no": "MDG",
+      "ideology_no": "grønn politikk / blokkuavhengig",
+      "seats_2025_2029": 8,
+      "color": "#439539"
+    },
+    {
+      "id": "krf",
+      "name_no": "Kristelig Folkeparti",
+      "short_no": "KrF",
+      "ideology_no": "kristendemokrati",
+      "seats_2025_2029": 7,
+      "color": "#FDBE00"
+    },
+    {
+      "id": "v",
+      "name_no": "Venstre",
+      "short_no": "V",
+      "ideology_no": "sosialliberalisme",
+      "seats_2025_2029": 3,
+      "color": "#006666"
+    }
+  ]
+}

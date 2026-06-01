@@ -1,0 +1,40 @@
+{
+  "_note": "The seven fixed knowledge domains used by the test. Do not add or rename domains; questions that fit none of these are dropped.",
+  "domains": [
+    {
+      "id": "economy",
+      "label_no": "Økonomi",
+      "description_no": "Skatt, avgifter, statsbudsjett, eierskap, arbeidsliv og velferdsfinansiering."
+    },
+    {
+      "id": "climate",
+      "label_no": "Klima og miljø",
+      "description_no": "Klimapolitikk, naturvern, energi, arealbruk og utslippstiltak."
+    },
+    {
+      "id": "immigration",
+      "label_no": "Innvandring",
+      "description_no": "Asyl- og flyktningpolitikk, integrering, statsborgerskap og oppholdstillatelse."
+    },
+    {
+      "id": "healthcare",
+      "label_no": "Helse",
+      "description_no": "Helsetjenester, sykehus, tannhelse, omsorg og folkehelse."
+    },
+    {
+      "id": "education",
+      "label_no": "Utdanning",
+      "description_no": "Barnehage, grunnskole, videregående, friskoler og høyere utdanning."
+    },
+    {
+      "id": "foreign_policy",
+      "label_no": "Utenrikspolitikk",
+      "description_no": "EU og EØS, NATO, forsvar, bistand og internasjonalt samarbeid."
+    },
+    {
+      "id": "procedural",
+      "label_no": "Statsforfatning og prosedyre",
+      "description_no": "Grunnloven, Stortinget, valgordning, regjeringsdannelse og statsinstitusjoner."
+    }
+  ]
+}

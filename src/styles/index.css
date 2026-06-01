@@ -1,0 +1,261 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+  "Folkeopplysning": a hand-printed civic almanac.
+  Two riso inks (blue-black + vermilion) on warm, grainy paper. Nothing here
+  is meant to look machine-perfect: rules wobble, the second colour prints a
+  hair off-register, and the marks look drawn by a human hand.
+*/
+:root {
+  --paper: #f2ead8; /* warm aged stock */
+  --paper-2: #ece0c6; /* darker leaf, for set-off blocks */
+  --paper-edge: #e6d8b9; /* deepest tone, card edges */
+  --ink: #20232e; /* blue-black riso ink */
+  --ink-soft: #3a3d49;
+  --muted: #6f6a59; /* faded ink for secondary text */
+  --vermilion: #d6431f; /* the warm spot colour, the human hand */
+  --vermilion-soft: #e7846a;
+  --blue: #2c4a78; /* second cool ink, for sources & links */
+  --correct: #2f6b46;
+  --incorrect: #c0331c;
+  --rule: #c8b894; /* warm hairline */
+  --rule-ink: #20232e;
+}
+
+html {
+  background-color: var(--paper);
+}
+
+body {
+  margin: 0;
+  background-color: var(--paper);
+  color: var(--ink);
+  font-family: "Newsreader", Georgia, serif;
+  font-optical-sizing: auto;
+  font-size: 19px;
+  line-height: 1.6;
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Paper grain: a fixed turbulence overlay multiplied over everything.
+   pointer-events:none so it never eats clicks; sits behind real content. */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  opacity: 0.5;
+  mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.22'/%3E%3C/svg%3E");
+}
+
+#root {
+  position: relative;
+  z-index: 1;
+}
+
+/* ── Type roles ─────────────────────────────────────────────── */
+
+h1,
+h2,
+h3 {
+  font-family: "Fraunces", Georgia, serif;
+  font-weight: 500;
+  font-variation-settings: "SOFT" 30, "WONK" 1, "opsz" 90;
+  letter-spacing: -0.012em;
+  line-height: 1.04;
+  text-wrap: balance;
+  margin: 0;
+}
+
+/* Stamped metadata label, set in Fraunces small caps, letterspaced. */
+.label {
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 12px;
+  font-weight: 600;
+  font-variation-settings: "opsz" 20;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+/* Tabular figures for scores and progress. */
+.tnum {
+  font-family: "Fraunces", Georgia, serif;
+  font-variant-numeric: tabular-nums lining-nums;
+  font-variation-settings: "opsz" 40;
+}
+
+/* Margin index marks (01, A, etc.) printed in the spot colour. */
+.index {
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 13px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.04em;
+  color: var(--vermilion);
+}
+
+/* The human hand: marker scribble for marginalia and pen-marks. */
+.hand {
+  font-family: "Caveat", "Comic Sans MS", cursive;
+  font-weight: 600;
+  color: var(--vermilion);
+  line-height: 1;
+}
+
+/* A wobbling hand-inked rule, used for major breaks and mastheads. */
+.rule-hand {
+  height: 7px;
+  border: 0;
+  width: 100%;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1200' height='7' preserveAspectRatio='none'%3E%3Cpath d='M0 4.2 C 120 1.5, 240 6.4, 360 4 S 600 1.2, 720 4.3 S 960 6.6, 1080 3.6 1200 4.4 1200 4.4' fill='none' stroke='%2320232e' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E");
+}
+
+/* Mis-registered riso edge: the vermilion plate printed a hair off. */
+.misprint {
+  box-shadow: 5px 5px 0 -1px var(--vermilion-soft);
+}
+.misprint-ink {
+  box-shadow: 4px 4px 0 0 var(--ink);
+}
+
+/* ── Focus ──────────────────────────────────────────────────── */
+:focus-visible {
+  outline: 2.5px solid var(--vermilion);
+  outline-offset: 3px;
+  border-radius: 1px;
+}
+
+/* ── Buttons: pressed ink stamps ────────────────────────────── */
+.btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 52px;
+  padding: 0 1.6rem;
+  border-radius: 3px;
+  font-family: "Fraunces", Georgia, serif;
+  font-weight: 600;
+  font-variation-settings: "opsz" 30;
+  font-size: 17px;
+  letter-spacing: 0.01em;
+  cursor: pointer;
+  transition:
+    transform 120ms cubic-bezier(0.2, 0.9, 0.3, 1.2),
+    box-shadow 120ms ease,
+    background-color 120ms ease,
+    color 120ms ease;
+}
+
+.btn-primary {
+  background-color: var(--ink);
+  color: var(--paper);
+  border: 1.5px solid var(--ink);
+  box-shadow: 4px 4px 0 0 var(--vermilion);
+}
+.btn-primary:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 6px 6px 0 0 var(--vermilion);
+}
+.btn-primary:active {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0 0 var(--vermilion);
+}
+
+.btn-ghost {
+  background-color: transparent;
+  color: var(--ink);
+  border: 1.5px solid var(--ink);
+  box-shadow: 3px 3px 0 0 var(--rule);
+}
+.btn-ghost:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 5px 5px 0 0 var(--vermilion-soft);
+  background-color: rgba(32, 35, 46, 0.04);
+}
+
+/* ── Entrances: ink settling onto the page ──────────────────── */
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.rise-in {
+  animation: rise-in 460ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+/* Staggered children: marks land one after another. */
+.stagger > * {
+  animation: rise-in 520ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+.stagger > *:nth-child(1) { animation-delay: 60ms; }
+.stagger > *:nth-child(2) { animation-delay: 150ms; }
+.stagger > *:nth-child(3) { animation-delay: 240ms; }
+.stagger > *:nth-child(4) { animation-delay: 330ms; }
+.stagger > *:nth-child(5) { animation-delay: 420ms; }
+.stagger > *:nth-child(6) { animation-delay: 510ms; }
+
+/* A rubber stamp thudding down, slightly crooked. */
+@keyframes stamp-down {
+  0% {
+    opacity: 0;
+    transform: rotate(var(--rot, -6deg)) scale(1.5);
+  }
+  60% {
+    opacity: 1;
+    transform: rotate(var(--rot, -6deg)) scale(0.94);
+  }
+  100% {
+    opacity: 1;
+    transform: rotate(var(--rot, -6deg)) scale(1);
+  }
+}
+.stamp {
+  animation: stamp-down 320ms cubic-bezier(0.3, 1.4, 0.5, 1) both;
+}
+
+/* Pen drawing itself onto the page (used by SVG marks). */
+@keyframes draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+.draw {
+  stroke-dasharray: var(--len, 600);
+  stroke-dashoffset: var(--len, 600);
+  animation: draw 620ms cubic-bezier(0.65, 0, 0.35, 1) forwards;
+}
+.draw-delay {
+  animation-delay: 180ms;
+}
+
+/* ── Reduced motion: everything settles instantly ───────────── */
+@media (prefers-reduced-motion: reduce) {
+  .rise-in,
+  .stagger > *,
+  .stamp {
+    animation: none !important;
+  }
+  .draw {
+    stroke-dashoffset: 0 !important;
+    animation: none !important;
+  }
+  * {
+    transition: none !important;
+  }
+}

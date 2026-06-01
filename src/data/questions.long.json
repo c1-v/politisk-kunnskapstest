@@ -1,0 +1,2452 @@
+[
+  {
+    "id": "proc_grl_001",
+    "type": "procedural_knowledge",
+    "domain": "procedural",
+    "associated_party": null,
+    "in_short": false,
+    "question_no": "Hva sier Grunnloven om hvor den lovgivende makt ligger?",
+    "options": [
+      {
+        "id": "a",
+        "text_no": "Hos Kongen i statsråd"
+      },
+      {
+        "id": "b",
+        "text_no": "Hos Stortinget"
+      },
+      {
+        "id": "c",
+        "text_no": "Hos Høyesterett"
+      },
+      {
+        "id": "d",
+        "text_no": "Hos statsministeren"
+      }
+    ],
+    "correct_answer": "b",
+    "explanation_no": "Grunnloven § 49 slår fast at folket utøver den lovgivende makt ved Stortinget.",
+    "source": {
+      "type": "official_document",
+      "citation": "Kongeriket Norges Grunnlov § 49",
+      "url": "https://lovdata.no/dokument/NL/lov/1814-05-17"
+    },
+    "version": "0.2",
+    "added": "2026-05-27"
+  },
+  {
+    "id": "proc_grl_002",
+    "type": "procedural_knowledge",
+    "domain": "procedural",
+    "associated_party": null,
+    "in_short": true,
+    "question_no": "Hvilken aldersgrense gjelder for stemmerett ved stortingsvalg i Norge?",
+    "options": [
+      {
+        "id": "a",
+        "text_no": "16 år"
+      },
+      {
+        "id": "b",
+        "text_no": "18 år"
+      },
+      {
+        "id": "c",
+        "text_no": "20 år"
+      },
+      {
+        "id": "d",
+        "text_no": "21 år"
+      }
+    ],
+    "correct_answer": "b",
+    "explanation_no": "Etter Grunnloven § 50 har norske statsborgere som har fylt 18 år innen utgangen av valgåret stemmerett ved stortingsvalg.",
+    "source": {
+      "type": "official_document",
+      "citation": "Kongeriket Norges Grunnlov § 50",
+      "url": "https://lovdata.no/dokument/NL/lov/1814-05-17"
+    },
+    "version": "0.2",
+    "added": "2026-05-27"
+  },
+  {
+    "id": "proc_grl_003",
+    "type": "procedural_knowledge",
+    "domain": "procedural",
+    "associated_party": null,
+    "in_short": false,
+    "question_no": "Hva kreves for at Stortinget skal kunne vedta en endring i Grunnloven?",
+    "options": [
+      {
+        "id": "a",
+        "text_no": "Alminnelig flertall i én stortingsperiode"
+      },
+      {
+        "id": "b",
+        "text_no": "To tredjedels flertall, og forslaget må behandles i to ulike stortingsperioder"
+      },
+      {
+        "id": "c",
+        "text_no": "Folkeavstemning med flertall"
+      },
+      {
+        "id": "d",
+        "text_no": "Godkjenning fra Høyesterett"
+      }
+    ],
+    "correct_answer": "b",
+    "explanation_no": "Grunnloven § 121 krever at grunnlovsendringer fremmes i én stortingsperiode og vedtas i den neste, med minst to tredjedels flertall.",
+    "source": {
+      "type": "official_document",
+      "citation": "Kongeriket Norges Grunnlov § 121",
+      "url": "https://lovdata.no/dokument/NL/lov/1814-05-17"
+    },
+    "version": "0.2",
+    "added": "2026-05-27"
+  },
+  {
+    "id": "proc_parlamentarisme_001",
+    "type": "procedural_knowledge",
+    "domain": "procedural",
+    "associated_party": null,
+    "in_short": false,
+    "question_no": "Hva innebærer prinsippet om negativ parlamentarisme i norsk regjeringsdannelse?",
+    "options": [
+      {
+        "id": "a",
+        "text_no": "Regjeringen kan sitte så lenge et flertall ikke stemmer mistillit"
+      },
+      {
+        "id": "b",
+        "text_no": "Regjeringen må ha aktiv flertallsstøtte for å kunne tiltre"
+      },
+      {
+        "id": "c",
+        "text_no": "Stortinget godkjenner hvert regjeringsmedlem ved egen avstemning"
+      },
+      {
+        "id": "d",
+        "text_no": "Kongen velger statsminister blant de tre største partilederne"
+      }
+    ],
+    "correct_answer": "a",
+    "explanation_no": "Negativ parlamentarisme innebærer at en regjering kan sitte uten aktiv flertallsstøtte, så lenge et flertall på Stortinget ikke vedtar mistillit. Statsministeren utnevnes formelt av Kongen i statsråd.",
+    "source": {
+      "type": "official_document",
+      "citation": "Grunnloven §§ 12 og 15; Stortinget.no, om parlamentarisme",
+      "url": "https://www.stortinget.no/no/Stortinget-og-demokratiet/Stortinget-undervisning/Parlamentarisme/"
+    },
+    "version": "0.2",
+    "added": "2026-05-27"
+  },
+  {
+    "id": "proc_riksrett_001",
+    "type": "procedural_knowledge",
+    "domain": "procedural",
+    "associated_party": null,
+    "in_short": false,
+    "question_no": "Hvem kan stilles for Riksretten etter Grunnloven § 86?",
+    "options": [
+      {
+        "id": "a",
+        "text_no": "Medlemmer av Statsrådet, Stortinget og Høyesterett"
+      },
+      {
+        "id": "b",
+        "text_no": "Statsministeren og de øvrige medlemmene av Statsrådet"
+      },
+      {
+        "id": "c",
+        "text_no": "Alle statlige tjenestepersoner med overordnet lederansvar"
+      },
+      {
+        "id": "d",
+        "text_no": "Stortingsrepresentanter som har begått grove etiske brudd"
+      }
+    ],
+    "correct_answer": "a",
+    "explanation_no": "Etter Grunnloven § 86 dømmer Riksretten i sak om straffansvar mot medlemmer av Statsrådet, Stortinget eller Høyesterett for forhold begått i embetet.",
+    "source": {
+      "type": "official_document",
+      "citation": "Grunnloven § 86",
+      "url": "https://lovdata.no/dokument/NL/lov/1814-05-17"
+    },
+    "version": "0.2",
+    "added": "2026-05-27"
+  },
+  {
+    "id": "proc_sametinget_001",
+    "type": "procedural_knowledge",
+    "domain": "procedural",
+    "associated_party": null,
+    "in_short": false,
+    "question_no": "Hvem har stemmerett ved sametingsvalg etter sameloven § 2-6?",
+    "options": [
+      {
+        "id": "a",
+        "text_no": "Personer som er ført i Sametingets valgmanntall etter egen erklæring"
+      },
+      {
+        "id": "b",
+        "text_no": "Alle norske statsborgere bosatt i samisk språkforvaltningsområde fra fødsel"
+      },
+      {
+        "id": "c",
+        "text_no": "Personer som kan dokumentere samisk avstamning i minst tre slektsledd"
+      },
+      {
+        "id": "d",
+        "text_no": "Alle som behersker minst ett av de samiske språkene flytende"
+      }
+    ],
+    "correct_answer": "a",
+    "explanation_no": "Stemmerett ved sametingsvalg krever innføring i Sametingets valgmanntall, basert på egen erklæring om at man oppfatter seg som same og oppfyller de objektive kriteriene i sameloven § 2-6.",
+    "source": {
+      "type": "official_document",
+      "citation": "Sameloven § 2-6",
+      "url": "https://lovdata.no/dokument/NL/lov/1987-06-12-56"
+    },
+    "version": "0.2",
+    "added": "2026-05-27"
+  },
+  {
+    "id": "proc_statsbudsjett_001",
+    "type": "procedural_knowledge",
+    "domain": "procedural",
+    "associated_party": null,
+    "in_short": false,
+    "question_no": "Hva er «Gul bok» i Stortingets behandling av statsbudsjettet?",
+    "options": [
+      {
+        "id": "a",
+        "text_no": "Regjeringens samlede forslag til statsbudsjett (Prop. 1 S)"
+      },
+      {
+        "id": "b",
+        "text_no": "Finanskomiteens innstilling om de samlede budsjettrammene (Innst. 2 S)"
+      },
+      {
+        "id": "c",
+        "text_no": "Riksrevisjonens årlige gjennomgang og kontroll av statsregnskapet"
+      },
+      {
+        "id": "d",
+        "text_no": "Fagkomiteenes innstillinger til de enkelte rammeområdene"
+      }
+    ],
+    "correct_answer": "a",
+    "explanation_no": "«Gul bok» er regjeringens samlede forslag til statsbudsjett (Prop. 1 S), lagt fram for Stortinget hver høst. Finanskomiteen avgir deretter innstilling om rammevedtak før fagkomiteene behandler de enkelte rammeområdene.",
+    "source": {
+      "type": "official_document",
+      "citation": "Stortinget.no, om budsjettarbeidet",
+      "url": "https://www.stortinget.no/no/Stortinget-og-demokratiet/Arbeidet/Budsjettarbeidet/"
+    },
+    "version": "0.2",
+    "added": "2026-05-27"
+  },
+  {
+    "id": "proc_storting_001",
+    "type": "procedural_knowledge",
+    "domain": "procedural",
+    "associated_party": null,
+    "in_short": true,
+    "question_no": "Hvor mange representanter velges til Stortinget?",
+    "options": [
+      {
+        "id": "a",
+        "text_no": "150 representanter"
+      },
+      {
+        "id": "b",
+        "text_no": "165 representanter"
+      },
+      {
+        "id": "c",
+        "text_no": "169 representanter"
+      },
+      {
+        "id": "d",
+        "text_no": "179 representanter"
+      }
+    ],
+    "correct_answer": "c",
+    "explanation_no": "Etter Grunnloven § 57 velges det 169 representanter til Stortinget: 150 distriktsmandater og 19 utjevningsmandater (ett fra hvert valgdistrikt).",
+    "source": {
+      "type": "official_document",
+      "citation": "Kongeriket Norges Grunnlov § 57",
+      "url": "https://lovdata.no/dokument/NL/lov/1814-05-17"
+    },
+    "version": "0.2",
+    "added": "2026-05-27"
+  },
+  {
+    "id": "proc_storting_002",
+    "type": "procedural_knowledge",
+    "domain": "procedural",
+    "associated_party": null,
+    "in_short": true,
+    "question_no": "Hva er sperregrensen for utjevningsmandater ved stortingsvalg i Norge?",
+    "options": [
+      {
+        "id": "a",
+        "text_no": "3 prosent av stemmene på landsbasis"
+      },
+      {
+        "id": "b",
+        "text_no": "4 prosent av stemmene på landsbasis"
+      },
+      {
+        "id": "c",
+        "text_no": "5 prosent av stemmene på landsbasis"
+      },
+      {
+        "id": "d",
+        "text_no": "Det finnes ingen sperregrense"
+      }
+    ],
+    "correct_answer": "b",
+    "explanation_no": "Grunnloven § 59 fastsetter at utjevningsmandater bare fordeles mellom partier som har fått minst fire prosent av stemmene på landsbasis.",
+    "source": {
+      "type": "official_document",
+      "citation": "Kongeriket Norges Grunnlov § 59",
+      "url": "https://lovdata.no/dokument/NL/lov/1814-05-17"
+    },
+    "version": "0.2",
+    "added": "2026-05-27"
+  },
+  {
+    "id": "proc_storting_004",
+    "type": "procedural_knowledge",
+    "domain": "procedural",
+    "associated_party": null,
+    "in_short": false,
+    "question_no": "Hvor lenge varer en stortingsperiode i Norge?",
+    "options": [
+      {
+        "id": "a",
+        "text_no": "To år"
+      },
+      {
+        "id": "b",
+        "text_no": "Tre år"
+      },
+      {
+        "id": "c",
+        "text_no": "Fire år"
+      },
+      {
+        "id": "d",
+        "text_no": "Fem år"
+      }
+    ],
+    "correct_answer": "c",
+    "explanation_no": "Etter Grunnloven § 54 holdes stortingsvalg hvert fjerde år, og en stortingsperiode varer dermed fire år.",
+    "source": {
+      "type": "official_document",
+      "citation": "Kongeriket Norges Grunnlov § 54",
+      "url": "https://lovdata.no/dokument/NL/lov/1814-05-17"
+    },
+    "version": "0.2",
+    "added": "2026-05-27"
+  },
+  {
+    "id": "proc_storting_005",
+    "type": "procedural_knowledge",
+    "domain": "procedural",
+    "associated_party": null,
+    "in_short": false,
+    "question_no": "Hvor mange stortingsrepresentanter trengs for alminnelig flertall i Stortinget?",
+    "options": [
+      {
+        "id": "a",
+        "text_no": "75 av 169"
+      },
+      {
+        "id": "b",
+        "text_no": "85 av 169"
+      },
+      {
+        "id": "c",
+        "text_no": "100 av 169"
+      },
+      {
+        "id": "d",
+        "text_no": "113 av 169 (to tredjedeler)"
+      }
+    ],
+    "correct_answer": "b",
+    "explanation_no": "Stortinget har 169 representanter, og 85 utgjør et alminnelig flertall. To tredjedeler kreves for blant annet grunnlovsendringer, jf. Grunnloven § 121.",
+    "source": {
+      "type": "official_document",
+      "citation": "Stortinget.no, om forhandlinger og avstemninger",
+      "url": "https://www.stortinget.no/no/Stortinget-og-demokratiet/Arbeidet/"
+    },
+    "version": "0.2",
+    "added": "2026-05-27"
+  },
+  {
+    "id": "proc_storting_006",
+    "type": "procedural_knowledge",
+    "domain": "procedural",
+    "associated_party": null,
+    "in_short": false,
+    "question_no": "Hvor mange politiske partier er representert på Stortinget i perioden 2025–2029?",
+    "options": [
+      {
+        "id": "a",
+        "text_no": "Sju partier"
+      },
+      {
+        "id": "b",
+        "text_no": "Åtte partier"
+      },
+      {
+        "id": "c",
+        "text_no": "Ni partier"
+      },
+      {
+        "id": "d",
+        "text_no": "Ti partier"
+      }
+    ],
+    "correct_answer": "c",
+    "explanation_no": "Etter stortingsvalget 2025 er ni partier representert på Stortinget: Ap (53), FrP (47), Høyre (24), SV (9), Sp (9), Rødt (9), MDG (8), KrF (7) og Venstre (3).",
+    "source": {
+      "type": "official_document",
+      "citation": "Stortinget: Partigruppene i perioden 2025–2029",
+      "url": "https://www.stortinget.no/no/stortinget-og-demokratiet/organene/partigruppene/"
+    },
+    "version": "0.2",
+    "added": "2026-05-27"
+  },
+  {
+    "id": "proc_storting_007",
+    "type": "procedural_knowledge",
+    "domain": "procedural",
+    "associated_party": null,
+    "in_short": true,
+    "question_no": "Hva må til for at en regjering må gå av som følge av et vedtak i Stortinget?",
+    "options": [
+      {
+        "id": "a",
+        "text_no": "Stortinget vedtar et mistillitsforslag mot regjeringen eller en statsråd"
+      },
+      {
+        "id": "b",
+        "text_no": "Kongen avskjediger regjeringen på eget initiativ"
+      },
+      {
+        "id": "c",
+        "text_no": "Høyesterett kjenner regjeringen ugyldig"
+      },
+      {
+        "id": "d",
+        "text_no": "Statsministeren må stille kabinettsspørsmål hvert år"
+      }
+    ],
+    "correct_answer": "a",
+    "explanation_no": "Etter prinsippet om parlamentarisme, som er nedfelt i Grunnloven § 15, må en regjering eller statsråd gå av dersom Stortinget vedtar mistillit.",
+    "source": {
+      "type": "official_document",
+      "citation": "Kongeriket Norges Grunnlov § 15",
+      "url": "https://lovdata.no/dokument/NL/lov/1814-05-17"
+    },
+    "version": "0.2",
+    "added": "2026-05-27"
+  },
+  {
+    "id": "proc_storting_008",
+    "type": "procedural_knowledge",
+    "domain": "procedural",
+    "associated_party": null,
+    "in_short": false,
+    "question_no": "Hvilken dato ble stortingsvalget i Norge avholdt i 2025?",
+    "options": [
+      {
+        "id": "a",
+        "text_no": "8. september 2025"
+      },
+      {
+        "id": "b",
+        "text_no": "11. september 2025"
+      },
+      {
+        "id": "c",
+        "text_no": "14. september 2025"
+      },
+      {
+        "id": "d",
+        "text_no": "1. oktober 2025"
+      }
+    ],
+    "correct_answer": "a",
+    "explanation_no": "Stortingsvalget 2025 ble avholdt mandag 8. september 2025.",
+    "source": {
+      "type": "official_document",
+      "citation": "Store norske leksikon: «Stortingsvalget 2025»",
+      "url": "https://snl.no/Stortingsvalget_2025"
+    },
+    "version": "0.2",
+    "added": "2026-05-27"
+  },
+  {
+    "id": "economy_ap_001",
+    "type": "position_knowledge",
+    "domain": "economy",
+    "associated_party": "ap",
+    "in_short": true,
+    "question_no": "Hvilket sysselsettingsmål fastsetter Arbeiderpartiet i sitt partiprogram for 2025–2029?",
+    "options": [
+      {
+        "id": "a",
+        "text_no": "At 100 000 flere personer skal være i arbeid innen 2030"
+      },
+      {
+        "id": "b",
+        "text_no": "At 150 000 flere personer skal være i arbeid innen 2030"
+      },
+      {
+        "id": "c",
+        "text_no": "At 250 000 flere personer skal være i arbeid innen 2030"
+      },
+      {
+        "id": "d",
+        "text_no": "Programmet inneholder ikke noe konkret tallfestet sysselsettingsmål"
+      }
+    ],
+    "correct_answer": "b",
+    "explanation_no": "Arbeiderpartiet har som mål å få 150 000 flere i arbeid innen 2030, jf. partiprogrammet 2025–2029 (kapittelet om arbeid og økonomi).",
+    "source": {
+      "type": "party_program",
+      "citation": "Arbeiderpartiets partiprogram 2025–2029, kapittel «Arbeid og økonomi»",
+      "url": "https://www.arbeiderpartiet.no/om/program/"
+    },
+    "version": "0.2",
+    "added": "2026-05-27"
+  },
+  {
+    "id": "economy_ap_002",
+    "type": "position_knowledge",
+    "domain": "economy",
+    "associated_party": "ap",
+    "in_short": false,
+    "question_no": "Hva foreslår Arbeiderpartiet i sitt partiprogram 2025–2029 om boligbygging?",
+    "options": [
+      {
+        "id": "a",
+        "text_no": "Bygge 50 000 boliger de neste fire årene"
+      },
+      {
+        "id": "b",
+        "text_no": "Bygge 130 000 boliger de neste fire årene"
+      },
+      {
+        "id": "c",
+        "text_no": "Bygge 250 000 boliger de neste fire årene"
+      },
+      {
+        "id": "d",
+        "text_no": "Programmet inneholder ikke noe tallfestet mål for boligbygging"
+      }
+    ],
+    "correct_answer": "b",
+    "explanation_no": "Arbeiderpartiet fastsetter et mål om at 130 000 boliger skal bygges de neste fire årene, jf. partiprogrammet 2025–2029, kapittelet «Bolig: En bolig for alle».",
+    "source": {
+      "type": "party_program",
+      "citation": "Arbeiderpartiets partiprogram 2025–2029, kapittel «Bolig: En bolig for alle»",
+      "url": "https://www.arbeiderpartiet.no/om/program/"
+    },
+    "version": "0.2",
+    "added": "2026-05-27"
+  },
+  {
+    "id": "economy_ap_003",
+    "type": "position_knowledge",
+    "domain": "economy",
+    "associated_party": "ap",
+    "in_short": false,
+    "question_no": "Hva er Arbeiderpartiets posisjon om sykelønn i partiprogrammet 2025–2029?",
+    "options": [
+      {
+        "id": "a",
+        "text_no": "Sykelønnen skal kuttes for å redusere sykefraværet"
+      },
+      {
+        "id": "b",
+        "text_no": "Sykelønnen skal beholdes uendret"
+      },
+      {
+        "id": "c",
+        "text_no": "Sykelønnen skal differensieres etter inntekt"
+      },
+      {
+        "id": "d",
+        "text_no": "Sykelønnen skal kun gjelde første 14 dager"
+      }
+    ],
+    "correct_answer": "b",
+    "explanation_no": "Arbeiderpartiet garanterer i partiprogrammet 2025–2029 for at sykelønnen ikke kuttes.",
+    "source": {
+      "type": "party_program",
+      "citation": "Arbeiderpartiets partiprogram 2025–2029, kapittel «Arbeidsliv»",
+      "url": "https://www.arbeiderpartiet.no/om/program/"
+    },
+    "version": "0.2",
+    "added": "2026-05-27"
+  },
+  {
+    "id": "economy_ap_004",
+    "type": "position_knowledge",
+    "domain": "economy",
+    "associated_party": "ap",
+    "in_short": false,
+    "question_no": "Hvilket eksportmål fastsetter Arbeiderpartiet i partiprogrammet 2025–2029?",
+    "options": [
+      {
+        "id": "a",
+        "text_no": "Doble fastlandseksporten innen 2030"
+      },
+      {
+        "id": "b",
+        "text_no": "Øke fastlandseksporten (utenom olje og gass) med 50 prosent innen 2030"
+      },
+      {
+        "id": "c",
+        "text_no": "Øke eksporten av olje og gass med 25 prosent innen 2030"
+      },
+      {
+        "id": "d",
+        "text_no": "Programmet inneholder ikke noe tallfestet eksportmål"
+      }
+    ],
+    "correct_answer": "b",
+    "explanation_no": "Arbeiderpartiet har som mål å øke norsk eksport utenom olje og gass med 50 prosent innen 2030, jf. partiprogrammet 2025–2029, kapittelet «Næring».",
+    "source": {
+      "type": "party_program",
+      "citation": "Arbeiderpartiets partiprogram 2025–2029, kapittel «Næring»",
+      "url": "https://www.arbeiderpartiet.no/om/program/"
+    },
+    "version": "0.2",
+    "added": "2026-05-27"
+  },
+  {
+    "id": "economy_ap_005",
+    "type": "position_knowledge",
+    "domain": "economy",
+    "associated_party": "ap",
+    "in_short": false,
+    "question_no": "Hva foreslår Arbeiderpartiet i partiprogrammet 2025–2029 om søndagsåpne butikker?",
+    "options": [
+      {
+        "id": "a",
+        "text_no": "Adgangen til å holde butikker åpne på søndager skal utvides"
+      },
+      {
+        "id": "b",
+        "text_no": "Adgangen til å holde butikker åpne på søndager skal ikke utvides"
+      },
+      {
+        "id": "c",
+        "text_no": "Reglene skal liberaliseres for små nærbutikker spesielt"
+      },
+      {
+        "id": "d",
+        "text_no": "Dagens unntak for kioskbestemmelsene skal strammes inn"
+      }
+    ],
+    "correct_answer": "b",
+    "explanation_no": "Arbeiderpartiet vil ikke utvide adgangen til å holde butikker åpne på søndager, jf. partiprogrammet 2025–2029, kapittelet «Handels- og tjenestenæring».",
+    "source": {
+      "type": "party_program",
+      "citation": "Arbeiderpartiets partiprogram 2025–2029, kapittel «Handels- og tjenestenæring»",
+      "url": "https://www.arbeiderpartiet.no/om/program/"
+    },
+    "version": "0.2",
+    "added": "2026-05-27"
+  },
+  {
+    "id": "economy_ap_006",
+    "type": "position_knowledge",
+    "domain": "economy",
+    "associated_party": "ap",
+    "in_short": false,
+    "question_no": "Hva foreslår Arbeiderpartiet i partiprogrammet 2025–2029 om selvforsyning av landbruksmatvarer?",
+    "options": [
+      {
+        "id": "a",
+        "text_no": "Selvforsyningsgraden skal være minst 30 prosent innen 2030"
+      },
+      {
+        "id": "b",
+        "text_no": "Selvforsyningsgraden skal være minst 50 prosent (korrigert for import) innen 2030"
+      },
+      {
+        "id": "c",
+        "text_no": "Selvforsyningsgraden skal være minst 80 prosent innen 2030"
+      },
+      {
+        "id": "d",
+        "text_no": "Programmet inneholder ikke noe tallfestet selvforsyningsmål"
+      }
+    ],
+    "correct_answer": "b",
+    "explanation_no": "Arbeiderpartiet vil jobbe for å øke selvforsyningsgraden for landbruksmatvarer til 50 prosent korrigert for import innen 2030, jf. partiprogrammet 2025–2029, kapittelet om landbruk.",
+    "source": {
+      "type": "party_program",
+      "citation": "Arbeiderpartiets partiprogram 2025–2029, kapittel «Landbruk og næringsmiddelindustrien»",
+      "url": "https://www.arbeiderpartiet.no/om/program/"
+    },
+    "version": "0.2",
+    "added": "2026-05-27"
+  },
+  {
+    "id": "foreign_policy_ap_001",
+    "type": "position_knowledge",
+    "domain": "foreign_policy",
+    "associated_party": "ap",
+    "in_short": false,
+    "question_no": "Hva sier Arbeiderpartiets program 2025–2029 om EØS-avtalen?",
+    "options": [
+      {
+        "id": "a",
+        "text_no": "Avtalen skal reforhandles for å begrense EUs innflytelse"
+      },
+      {
+        "id": "b",
+        "text_no": "Avtalen skal erstattes med en bilateral handelsavtale"
+      },
+      {
+        "id": "c",
+        "text_no": "Arbeiderpartiet garanterer for EØS-avtalen"
+      },
+      {
+        "id": "d",
+        "text_no": "Avtalen skal avsluttes innen utgangen av perioden"
+      }
+    ],
+    "correct_answer": "c",
+    "explanation_no": "I partiprogrammet 2025–2029 skriver Arbeiderpartiet at de garanterer for EØS-avtalen og for at Norge skal ha et tett samarbeid med Europa.",
+    "source": {
+      "type": "party_program",
+      "citation": "Arbeiderpartiets partiprogram 2025–2029, innledning og kapittel «Næring»",
+      "url": "https://www.arbeiderpartiet.no/om/program/"
+    },
+    "version": "0.2",
+    "added": "2026-05-27"
+  },
+  {
+    "id": "immigration_ap_001",
+    "type": "position_knowledge",
+    "domain": "immigration",
+    "associated_party": "ap",
+    "in_short": false,
+    "question_no": "Hvilken prioritering legger Arbeiderpartiet vekt på i flyktning- og asylpolitikken i partiprogrammet 2025–2029?",
+    "options": [
+      {
+        "id": "a",
+        "text_no": "Behandle norske asylsøknader i mottakssentre utenfor Europa"
+      },
+      {
+        "id": "b",
+        "text_no": "Prioritere kvoteflyktninger gjennom FN, vurdert mot øvrige asylankomster"
+      },
+      {
+        "id": "c",
+        "text_no": "Innføre et fast årlig tak på antall innvilgede asylsøknader"
+      },
+      {
+        "id": "d",
+        "text_no": "Trekke Norge ut av Schengen- og Dublin-samarbeidet"
+      }
+    ],
+    "correct_answer": "b",
+    "explanation_no": "Arbeiderpartiet vil prioritere flyktninger gjennom FNs kvotesystem og se nivået på kvoten i lys av nivået på øvrige asylankomster, jf. partiprogrammet 2025–2029, kapittelet om flyktning- og asylpolitikk.",
+    "source": {
+      "type": "party_program",
+      "citation": "Arbeiderpartiets partiprogram 2025–2029, kapittel «Flyktning- og asylpolitikk»",
+      "url": "https://www.arbeiderpartiet.no/om/program/"
+    },
+    "version": "0.2",
+    "added": "2026-05-27"
+  },
+  {
+    "id": "economy_frp_001",
+    "type": "position_knowledge",
+    "domain": "economy",
+    "associated_party": "frp",
+    "in_short": false,
+    "question_no": "Hva foreslår Fremskrittspartiet i partiprogrammet 2025–2029 om fylkeskommunene?",
+    "options": [
+      {
+        "id": "a",
+        "text_no": "Fylkeskommunene skal styrkes med flere oppgaver"
+      },
+      {
+        "id": "b",
+        "text_no": "Fylkeskommunene skal legges ned; oppgavene fordeles mellom stat og kommune"
+      },
+      {
+        "id": "c",
+        "text_no": "Antall fylker skal økes til 19"
+      },
+      {
+        "id": "d",
+        "text_no": "Fylkeskommunenes oppgaver skal overtas av Sametinget i samiske områder"
+      }
+    ],
+    "correct_answer": "b",
+    "explanation_no": "FrP vil legge ned fylkeskommunen og fordele oppgavene mellom stat, kommune og private, jf. partiprogrammet 2025–2029.",
+    "source": {
+      "type": "party_program",
+      "citation": "Fremskrittspartiets partiprogram 2025–2029, kapittel «Kommunen»",
+      "url": "https://www.frp.no/files/Program/2025/FrP-Partiprogram-2025-2029.pdf"
+    },
+    "version": "0.2",
+    "added": "2026-05-27"
+  },
+  {
+    "id": "economy_frp_002",
+    "type": "position_knowledge",
+    "domain": "economy",
+    "associated_party": "frp",
+    "in_short": false,
+    "question_no": "Hva foreslår Fremskrittspartiet i partiprogrammet 2025–2029 om eiendomsskatten?",
+    "options": [
+      {
+        "id": "a",
+        "text_no": "Innføre en nasjonal eiendomsskatt"
+      },
+      {
+        "id": "b",
+        "text_no": "Avvikle eiendomsskatten"
+      },
+      {
+        "id": "c",
+        "text_no": "Øke eiendomsskatten på sekundærboliger"
+      },
+      {
+        "id": "d",
+        "text_no": "Differensiere eiendomsskatten etter boligens energimerking"
+      }
+    ],
+    "correct_answer": "b",
+    "explanation_no": "FrP vil avvikle eiendomsskatten, jf. partiprogrammet 2025–2029, kapittelet om kommunen.",
+    "source": {
+      "type": "party_program",
+      "citation": "Fremskrittspartiets partiprogram 2025–2029, kapittel «Kommunen»",
+      "url": "https://www.frp.no/files/Program/2025/FrP-Partiprogram-2025-2029.pdf"
+    },
+    "version": "0.2",
+    "added": "2026-05-27"
+  },
+  {
+    "id": "foreign_policy_frp_001",
+    "type": "position_knowledge",
+    "domain": "foreign_policy",
+    "associated_party": "frp",
+    "in_short": false,
+    "question_no": "Hva foreslår Fremskrittspartiet i partiprogrammet 2025–2029 om norsk bistand?",
+    "options": [
+      {
+        "id": "a",
+        "text_no": "Bistanden skal trappes opp til 1,5 prosent av BNI"
+      },
+      {
+        "id": "b",
+        "text_no": "Bistandsbudsjettet skal begrenses til maksimalt 0,7 prosent av BNI"
+      },
+      {
+        "id": "c",
+        "text_no": "Bistanden skal fjernes helt"
+      },
+      {
+        "id": "d",
+        "text_no": "Programmet tar ikke stilling til bistandens nivå"
+      }
+    ],
+    "correct_answer": "b",
+    "explanation_no": "FrP vil begrense bistandsbudsjettet til maksimalt 0,7 prosent av BNI (bruttonasjonalinntekt), jf. partiprogrammet 2025–2029.",
+    "source": {
+      "type": "party_program",
+      "citation": "Fremskrittspartiets partiprogram 2025–2029, kapittel «Bistand»",
+      "url": "https://www.frp.no/files/Program/2025/FrP-Partiprogram-2025-2029.pdf"
+    },
+    "version": "0.2",
+    "added": "2026-05-27"
+  },
+  {
+    "id": "foreign_policy_frp_002",
+    "type": "position_knowledge",
+    "domain": "foreign_policy",
+    "associated_party": "frp",
+    "in_short": false,
+    "question_no": "Hva foreslår Fremskrittspartiet om FNs migrasjonsavtale i partiprogrammet 2025–2029?",
+    "options": [
+      {
+        "id": "a",
+        "text_no": "Norge skal slutte seg fullt ut til avtalen"
+      },
+      {
+        "id": "b",
+        "text_no": "Norge skal trekkes ut av FNs migrasjonsavtale"
+      },
+      {
+        "id": "c",
+        "text_no": "Avtalen skal reforhandles på enkelte punkter"
+      },
+      {
+        "id": "d",
+        "text_no": "Programmet tar ikke stilling til spørsmålet"
+      }
+    ],
+    "correct_answer": "b",
+    "explanation_no": "FrP vil trekke Norge ut av FNs migrasjonsavtale, jf. partiprogrammet 2025–2029.",
+    "source": {
+      "type": "party_program",
+      "citation": "Fremskrittspartiets partiprogram 2025–2029, kapittel «Et nytt asylsystem»",
+      "url": "https://www.frp.no/files/Program/2025/FrP-Partiprogram-2025-2029.pdf"
+    },
+    "version": "0.2",
+    "added": "2026-05-27"
+  },
+  {
+    "id": "foreign_policy_frp_003",
+    "type": "position_knowledge",
+    "domain": "foreign_policy",
+    "associated_party": "frp",
+    "in_short": false,
+    "question_no": "Hva er Fremskrittspartiets standpunkt om norsk EU-medlemskap i partiprogrammet 2025–2029?",
+    "options": [
+      {
+        "id": "a",
+        "text_no": "Norge bør melde seg inn i EU"
+      },
+      {
+        "id": "b",
+        "text_no": "FrP arbeider for nei til EU-medlemskap, avgjort ved folkeavstemning"
+      },
+      {
+        "id": "c",
+        "text_no": "FrP er nøytral i spørsmålet"
+      },
+      {
+        "id": "d",
+        "text_no": "Norge bør melde seg ut av EØS umiddelbart"
+      }
+    ],
+    "correct_answer": "b",
+    "explanation_no": "FrP arbeider for et fortsatt nei til norsk medlemskap i EU, og mener at Norges forhold til EU skal avgjøres gjennom folkeavstemning, jf. partiprogrammet 2025–2029.",
+    "source": {
+      "type": "party_program",
+      "citation": "Fremskrittspartiets partiprogram 2025–2029, kapittel «Norge og Europa»",
+      "url": "https://www.frp.no/files/Program/2025/FrP-Partiprogram-2025-2029.pdf"
+    },
+    "version": "0.2",
+    "added": "2026-05-27"
+  },
+  {
+    "id": "immigration_frp_001",
+    "type": "position_knowledge",
+    "domain": "immigration",
+    "associated_party": "frp",
+    "in_short": true,
+    "question_no": "Hva foreslår Fremskrittspartiet i sitt partiprogram 2025–2029 om behandling av asylsøknader?",
+    "options": [
+      {
+        "id": "a",
+        "text_no": "Asylsøknader skal behandles raskere i ordinære norske mottak"
+      },
+      {
+        "id": "b",
+        "text_no": "Asylsøkere skal overføres til asylsenter utenfor Europa, drevet av norske myndigheter"
+      },
+      {
+        "id": "c",
+        "text_no": "Norge skal slutte å motta asylsøknader fullstendig"
+      },
+      {
+        "id": "d",
+        "text_no": "Asylsøknader skal kun behandles ved norske ambassader i utlandet"
+      }
+    ],
+    "correct_answer": "b",
+    "explanation_no": "FrP vil opprette asylsenter utenfor Europa der alle asylsøkere som kommer til Norge blir sendt for å få behandlet søknaden av norske myndigheter, jf. partiprogrammet 2025–2029.",
+    "source": {
+      "type": "party_program",
+      "citation": "Fremskrittspartiets partiprogram 2025–2029, kapittel «Et nytt asylsystem»",
+      "url": "https://www.frp.no/files/Program/2025/FrP-Partiprogram-2025-2029.pdf"
+    },
+    "version": "0.2",
+    "added": "2026-05-27"
+  },
+  {
+    "id": "immigration_frp_002",
+    "type": "position_knowledge",
+    "domain": "immigration",
+    "associated_party": "frp",
+    "in_short": false,
+    "question_no": "Hva foreslår Fremskrittspartiet i partiprogrammet 2025–2029 om krav til botid for permanent oppholdstillatelse?",
+    "options": [
+      {
+        "id": "a",
+        "text_no": "Beholde dagens krav om 5 års botid uten tilleggsvilkår"
+      },
+      {
+        "id": "b",
+        "text_no": "Senke kravet til 3 års botid for å lette integreringen"
+      },
+      {
+        "id": "c",
+        "text_no": "Heve kravet til 8 års botid med krav om plettfri vandel og selvforsørgelse"
+      },
+      {
+        "id": "d",
+        "text_no": "Heve kravet til 12 års botid med krav om bestått språkprøve"
+      }
+    ],
+    "correct_answer": "c",
+    "explanation_no": "FrP vil at permanent oppholdstillatelse først skal kunne innvilges etter åtte år, forutsatt plettfri vandel og selvforsørgelse de siste fem år, jf. partiprogrammet 2025–2029.",
+    "source": {
+      "type": "party_program",
+      "citation": "Fremskrittspartiets partiprogram 2025–2029, kapittel «Asylsøkere»",
+      "url": "https://www.frp.no/files/Program/2025/FrP-Partiprogram-2025-2029.pdf"
+    },
+    "version": "0.2",
+    "added": "2026-05-27"
+  },
+  {
+    "id": "immigration_frp_003",
+    "type": "position_knowledge",
+    "domain": "immigration",
+    "associated_party": "frp",
+    "in_short": false,
+    "question_no": "Hva foreslår Fremskrittspartiet i partiprogrammet 2025–2029 om bruk av barnehijab i barnehage og grunnskole?",
+    "options": [
+      {
+        "id": "a",
+        "text_no": "Barnehijab skal tillates uten begrensninger"
+      },
+      {
+        "id": "b",
+        "text_no": "Barnehijab skal forbys i barnehage og grunnskole"
+      },
+      {
+        "id": "c",
+        "text_no": "Bruk av barnehijab skal være opp til den enkelte skole"
+      },
+      {
+        "id": "d",
+        "text_no": "Programmet tar ikke stilling til barnehijab i skolen"
+      }
+    ],
+    "correct_answer": "b",
+    "explanation_no": "FrP vil forby barnehijab i barnehage og grunnskole, jf. partiprogrammet 2025–2029.",
+    "source": {
+      "type": "party_program",
+      "citation": "Fremskrittspartiets partiprogram 2025–2029, kapittel «Like rettigheter og plikter i Norge uansett bakgrunn»",
+      "url": "https://www.frp.no/files/Program/2025/FrP-Partiprogram-2025-2029.pdf"
+    },
+    "version": "0.2",
+    "added": "2026-05-27"
+  },
+  {
+    "id": "economy_h_001",
+    "type": "position_knowledge",
+    "domain": "economy",
+    "associated_party": "h",
+    "in_short": false,
+    "question_no": "Hva foreslår Høyre i stortingsvalgprogrammet 2025–2029 om formuesskatten på arbeidende kapital?",
+    "options": [
+      {
+        "id": "a",
+        "text_no": "Den skal økes"
+      },
+      {
+        "id": "b",
+        "text_no": "Den skal beholdes uendret"
+      },
+      {
+        "id": "c",
+        "text_no": "Den skal fjernes"
+      },
+      {
+        "id": "d",
+        "text_no": "Den skal differensieres etter bransje"
+      }
+    ],
+    "correct_answer": "c",
+    "explanation_no": "Høyre vil fjerne formuesskatten på arbeidende kapital, jf. stortingsvalgprogrammet 2025–2029, kapittelet om skatt og avgift.",
+    "source": {
+      "type": "party_program",
+      "citation": "Høyres stortingsvalgprogram 2025–2029, kapittel «Skatt og avgift»",
+      "url": "https://hoyre.no/partiprogram-nettmodus/"
+    },
+    "version": "0.2",
+    "added": "2026-05-27"
+  },
+  {
+    "id": "economy_h_002",
+    "type": "position_knowledge",
+    "domain": "economy",
+    "associated_party": "h",
+    "in_short": false,
+    "question_no": "Hva er Høyres posisjon om arveavgift i stortingsvalgprogrammet 2025–2029?",
+    "options": [
+      {
+        "id": "a",
+        "text_no": "Innføre en ny arveavgift med høyt bunnfradrag"
+      },
+      {
+        "id": "b",
+        "text_no": "Innføre arveavgift kun på store arver"
+      },
+      {
+        "id": "c",
+        "text_no": "Ikke gjeninnføre arveavgift"
+      },
+      {
+        "id": "d",
+        "text_no": "Innføre en flat arveavgift på 25 prosent"
+      }
+    ],
+    "correct_answer": "c",
+    "explanation_no": "Høyre vil ikke gjeninnføre arveavgift, jf. stortingsvalgprogrammet 2025–2029, kapittelet om skatt og avgift.",
+    "source": {
+      "type": "party_program",
+      "citation": "Høyres stortingsvalgprogram 2025–2029, kapittel «Skatt og avgift»",
+      "url": "https://hoyre.no/partiprogram-nettmodus/"
+    },
+    "version": "0.2",
+    "added": "2026-05-27"
+  },
+  {
+    "id": "economy_h_003",
+    "type": "position_knowledge",
+    "domain": "economy",
+    "associated_party": "h",
+    "in_short": false,
+    "question_no": "Hva er Høyres uttalte mål om offentlig sektors andel av økonomien i partiprogrammet 2025–2029?",
+    "options": [
+      {
+        "id": "a",
+        "text_no": "Det offentliges andel av fastlands-BNP skal økes betydelig"
+      },
+      {
+        "id": "b",
+        "text_no": "Det offentliges andel av fastlands-BNP skal senkes"
+      },
+      {
+        "id": "c",
+        "text_no": "Andelen skal holdes konstant på 60 prosent"
+      },
+      {
+        "id": "d",
+        "text_no": "Programmet tar ikke stilling til spørsmålet"
+      }
+    ],
+    "correct_answer": "b",
+    "explanation_no": "Høyre har som mål å senke det offentliges andel av fastlands-BNP, jf. stortingsvalgprogrammet 2025–2029.",
+    "source": {
+      "type": "party_program",
+      "citation": "Høyres stortingsvalgprogram 2025–2029, kapittel «Trygg økonomisk styring»",
+      "url": "https://hoyre.no/partiprogram-nettmodus/"
+    },
+    "version": "0.2",
+    "added": "2026-05-27"
+  },
+  {
+    "id": "education_h_001",
+    "type": "position_knowledge",
+    "domain": "education",
+    "associated_party": "h",
+    "in_short": false,
+    "question_no": "Hva foreslår Høyre om mobiltelefoner i grunnskolen i stortingsvalgprogrammet 2025–2029?",
+    "options": [
+      {
+        "id": "a",
+        "text_no": "Bruk av mobil skal være opp til skolens egen ordensregel"
+      },
+      {
+        "id": "b",
+        "text_no": "Grunnskolen skal være mobilfri, med unntak når lærer bruker mobilen som pedagogisk verktøy"
+      },
+      {
+        "id": "c",
+        "text_no": "Bruk av mobil skal være elevenes eget valg"
+      },
+      {
+        "id": "d",
+        "text_no": "Programmet tar ikke stilling til mobilbruk i skolen"
+      }
+    ],
+    "correct_answer": "b",
+    "explanation_no": "Høyre vil at grunnskolen skal være mobilfri, med unntak for når læreren vil ta mobilen i bruk i undervisningen som et pedagogisk verktøy, jf. stortingsvalgprogrammet 2025–2029, kapittelet om grunnskole.",
+    "source": {
+      "type": "party_program",
+      "citation": "Høyres stortingsvalgprogram 2025–2029, kapittel «Grunnskole»",
+      "url": "https://hoyre.no/partiprogram-nettmodus/"
+    },
+    "version": "0.2",
+    "added": "2026-05-27"
+  },
+  {
+    "id": "education_h_002",
+    "type": "position_knowledge",
+    "domain": "education",
+    "associated_party": "h",
+    "in_short": false,
+    "question_no": "Hva er Høyres standpunkt om skolevalg i videregående opplæring i stortingsvalgprogrammet 2025–2029?",
+    "options": [
+      {
+        "id": "a",
+        "text_no": "Nærskoleprinsippet skal gjelde i hele landet"
+      },
+      {
+        "id": "b",
+        "text_no": "Fritt skolevalg skal innføres i hele landet"
+      },
+      {
+        "id": "c",
+        "text_no": "Fylkene skal selv velge inntaksmodell, uten nasjonale føringer"
+      },
+      {
+        "id": "d",
+        "text_no": "Inntak skal skje ved loddtrekning"
+      }
+    ],
+    "correct_answer": "b",
+    "explanation_no": "Høyre vil ha fritt skolevalg i hele landet, jf. stortingsvalgprogrammet 2025–2029, kapittelet om videregående opplæring.",
+    "source": {
+      "type": "party_program",
+      "citation": "Høyres stortingsvalgprogram 2025–2029, kapittel «Videregående opplæring»",
+      "url": "https://hoyre.no/partiprogram-nettmodus/"
+    },
+    "version": "0.2",
+    "added": "2026-05-27"
+  },
+  {
+    "id": "foreign_policy_h_001",
+    "type": "position_knowledge",
+    "domain": "foreign_policy",
+    "associated_party": "h",
+    "in_short": true,
+    "question_no": "Hva er Høyres standpunkt til norsk EU-medlemskap i stortingsvalgprogrammet 2025–2029?",
+    "options": [
+      {
+        "id": "a",
+        "text_no": "Norge bør forbli utenfor EU, og kun EØS-avtalen videreføres"
+      },
+      {
+        "id": "b",
+        "text_no": "Norge bør bli fullverdig medlem av EU"
+      },
+      {
+        "id": "c",
+        "text_no": "Spørsmålet skal ikke tas opp i denne stortingsperioden"
+      },
+      {
+        "id": "d",
+        "text_no": "Norge bør tre ut av EØS-avtalen"
+      }
+    ],
+    "correct_answer": "b",
+    "explanation_no": "Høyre skriver i sitt stortingsvalgprogram 2025–2029 at norsk velferd, sikkerhet og konkurransekraft blir bedre om Norge blir fullverdig medlem av EU, og at partiet vil arbeide for norsk EU-medlemskap.",
+    "source": {
+      "type": "party_program",
+      "citation": "Høyres stortingsvalgprogram 2025–2029, kapittel «Mer samarbeid og et sterkere forsvar»",
+      "url": "https://hoyre.no/partiprogram-nettmodus/"
+    },
+    "version": "0.2",
+    "added": "2026-05-27"
+  },
+  {
+    "id": "foreign_policy_h_002",
+    "type": "position_knowledge",
+    "domain": "foreign_policy",
+    "associated_party": "h",
+    "in_short": false,
+    "question_no": "Hva foreslår Høyre om Statens pensjonsfond utland (oljefondet) og forsvarsindustri i stortingsvalgprogrammet 2025–2029?",
+    "options": [
+      {
+        "id": "a",
+        "text_no": "Oljefondet skal trekke seg ut av all våpenindustri"
+      },
+      {
+        "id": "b",
+        "text_no": "Oljefondet skal kunne investere i børsnotert forsvarsindustri"
+      },
+      {
+        "id": "c",
+        "text_no": "Oljefondet skal opprette et eget fond for forsvarsinvesteringer i Norge"
+      },
+      {
+        "id": "d",
+        "text_no": "Programmet tar ikke stilling til spørsmålet"
+      }
+    ],
+    "correct_answer": "b",
+    "explanation_no": "Høyre vil la Statens pensjonsfond utland investere i børsnotert forsvarsindustri som er viktig for norsk og alliert sikkerhet, jf. stortingsvalgprogrammet 2025–2029.",
+    "source": {
+      "type": "party_program",
+      "citation": "Høyres stortingsvalgprogram 2025–2029, kapittel «Trygg økonomisk styring»",
+      "url": "https://hoyre.no/partiprogram-nettmodus/"
+    },
+    "version": "0.2",
+    "added": "2026-05-27"
+  },
+  {
+    "id": "immigration_h_001",
+    "type": "position_knowledge",
+    "domain": "immigration",
+    "associated_party": "h",
+    "in_short": false,
+    "question_no": "Hva foreslår Høyre om kvoteflyktninger i stortingsvalgprogrammet 2025–2029?",
+    "options": [
+      {
+        "id": "a",
+        "text_no": "Holde antallet lavt og se det i sammenheng med asylankomstene"
+      },
+      {
+        "id": "b",
+        "text_no": "Ta imot 5000 overføringsflyktninger årlig slik FN anbefaler"
+      },
+      {
+        "id": "c",
+        "text_no": "Fastsette antallet etter ledig kapasitet i kommunene hvert år"
+      },
+      {
+        "id": "d",
+        "text_no": "Prioritere kvoteflyktninger framfor asylsøkere som kommer selv"
+      }
+    ],
+    "correct_answer": "a",
+    "explanation_no": "Høyre vil holde antallet kvoteflyktninger lavt i årene fremover og se antallet i sammenheng med asylankomstene, jf. stortingsvalgprogrammet 2025–2029, kapittelet «Asyl- og flyktningpolitikk».",
+    "source": {
+      "type": "party_program",
+      "citation": "Høyres stortingsvalgprogram 2025–2029, kapittel «Innvandring og integrering», avsnitt «Asyl- og flyktningpolitikk»",
+      "url": "https://hoyre.no/partiprogram-nettmodus/"
+    },
+    "version": "0.2",
+    "added": "2026-05-27"
+  },
+  {
+    "id": "immigration_h_002",
+    "type": "position_knowledge",
+    "domain": "immigration",
+    "associated_party": "h",
+    "in_short": false,
+    "question_no": "Hva foreslår Høyre om vilkår for permanent oppholdstillatelse i stortingsvalgprogrammet 2025–2029?",
+    "options": [
+      {
+        "id": "a",
+        "text_no": "Krav om selvforsørgelse i minst fire år gjennom arbeidsdeltakelse"
+      },
+      {
+        "id": "b",
+        "text_no": "Krav om bestått prøve i norsk muntlig på B1-nivå"
+      },
+      {
+        "id": "c",
+        "text_no": "Senke botidskravet til tre år for borgere utenfor EØS"
+      },
+      {
+        "id": "d",
+        "text_no": "Krav om ti års sammenhengende botid uten avbrudd"
+      }
+    ],
+    "correct_answer": "a",
+    "explanation_no": "Høyre vil innføre krav om å ha forsørget seg selv i minst fire år gjennom arbeidsdeltakelse for å få permanent oppholdstillatelse, jf. stortingsvalgprogrammet 2025–2029, kapittelet «Statsborgerskap og permanent opphold».",
+    "source": {
+      "type": "party_program",
+      "citation": "Høyres stortingsvalgprogram 2025–2029, kapittel «Statsborgerskap og permanent opphold»",
+      "url": "https://hoyre.no/partiprogram-nettmodus/"
+    },
+    "version": "0.2",
+    "added": "2026-05-27"
+  },
+  {
+    "id": "climate_sv_001",
+    "type": "position_knowledge",
+    "domain": "climate",
+    "associated_party": "sv",
+    "in_short": false,
+    "question_no": "Hva foreslår SV i arbeidsprogrammet 2025–2029 om Oljefondets investeringer i fossil energi?",
+    "options": [
+      {
+        "id": "a",
+        "text_no": "Oljefondet skal øke investeringene i olje og gass"
+      },
+      {
+        "id": "b",
+        "text_no": "Oljefondet skal trekkes ut av fossil energi, våpenselskap og okkupasjon"
+      },
+      {
+        "id": "c",
+        "text_no": "Oljefondet skal opprette et eget fossilfond"
+      },
+      {
+        "id": "d",
+        "text_no": "Programmet tar ikke stilling til Oljefondets investeringer i fossil energi"
+      }
+    ],
+    "correct_answer": "b",
+    "explanation_no": "SV vil trekke oljefondet ut av fossil energi, våpenselskap og okkupasjon, jf. arbeidsprogrammet 2025–2029.",
+    "source": {
+      "type": "party_program",
+      "citation": "SVs arbeidsprogram 2025–2029, kapittel 1.10",
+      "url": "https://www.sv.no/wp-content/uploads/2025/04/svs-arbeidsprogram-2025-29-bm.pdf"
+    },
+    "version": "0.2",
+    "added": "2026-05-27"
+  },
+  {
+    "id": "climate_sv_002",
+    "type": "position_knowledge",
+    "domain": "climate",
+    "associated_party": "sv",
+    "in_short": false,
+    "question_no": "Hva foreslår SV i arbeidsprogrammet 2025–2029 om EUs fjerde energimarkedspakke?",
+    "options": [
+      {
+        "id": "a",
+        "text_no": "Norge skal slutte seg fullt ut til pakken"
+      },
+      {
+        "id": "b",
+        "text_no": "SV vil si nei til pakken og melde Norge ut av EUs energiunion og ACER"
+      },
+      {
+        "id": "c",
+        "text_no": "Pakken skal innføres med begrenset omfang"
+      },
+      {
+        "id": "d",
+        "text_no": "Programmet tar ikke stilling til EUs fjerde energimarkedspakke"
+      }
+    ],
+    "correct_answer": "b",
+    "explanation_no": "SV vil si nei til EUs fjerde energimarkedspakke og fornybardirektivet, og melde Norge ut av EUs energiunion og energibyrået ACER, jf. arbeidsprogrammet 2025–2029.",
+    "source": {
+      "type": "party_program",
+      "citation": "SVs arbeidsprogram 2025–2029, kapittel 1.6 «Kraft på folkets og miljøets premisser»",
+      "url": "https://www.sv.no/wp-content/uploads/2025/04/svs-arbeidsprogram-2025-29-bm.pdf"
+    },
+    "version": "0.2",
+    "added": "2026-05-27"
+  },
+  {
+    "id": "economy_sv_001",
+    "type": "position_knowledge",
+    "domain": "economy",
+    "associated_party": "sv",
+    "in_short": false,
+    "question_no": "Hva foreslår SV i arbeidsprogrammet 2025–2029 om normalarbeidstid?",
+    "options": [
+      {
+        "id": "a",
+        "text_no": "Beholde 8-timers arbeidsdag og 37,5 timers uke"
+      },
+      {
+        "id": "b",
+        "text_no": "Innføre 9-timers arbeidsdag for å øke produktiviteten"
+      },
+      {
+        "id": "c",
+        "text_no": "Gradvis arbeidstidsreduksjon mot 7-timers dag og 35-timers uke"
+      },
+      {
+        "id": "d",
+        "text_no": "Avskaffe lovregulert normalarbeidstid"
+      }
+    ],
+    "correct_answer": "c",
+    "explanation_no": "SV vil i perioden foreslå at ordinær lovfestet arbeidstid går fra 8 timers arbeidsdag til 7 timers arbeidsdag og 35 timers uke, med 30-timersuke / 6-timersdag som mål.",
+    "source": {
+      "type": "party_program",
+      "citation": "SVs arbeidsprogram 2025–2029, kapittel 1.3 «Flere folk i arbeid»",
+      "url": "https://www.sv.no/wp-content/uploads/2025/04/svs-arbeidsprogram-2025-29-bm.pdf"
+    },
+    "version": "0.2",
+    "added": "2026-05-27"
+  },
+  {
+    "id": "economy_sv_002",
+    "type": "position_knowledge",
+    "domain": "economy",
+    "associated_party": "sv",
+    "in_short": false,
+    "question_no": "Hva foreslår SV i arbeidsprogrammet 2025–2029 om bemanningsbransjen?",
+    "options": [
+      {
+        "id": "a",
+        "text_no": "Bemanningsbransjen skal styrkes og dereguleres"
+      },
+      {
+        "id": "b",
+        "text_no": "Bemanningsbransjen skal avvikles, og arbeidsformidling skal være et offentlig ansvar"
+      },
+      {
+        "id": "c",
+        "text_no": "Bemanningsbransjen skal kun tillates innen helsesektoren"
+      },
+      {
+        "id": "d",
+        "text_no": "Programmet tar ikke stilling til spørsmålet"
+      }
+    ],
+    "correct_answer": "b",
+    "explanation_no": "SV vil avvikle bemanningsbransjen og gjøre arbeidsformidling til et offentlig ansvar, jf. arbeidsprogrammet 2025–2029, kapittel 2.2.",
+    "source": {
+      "type": "party_program",
+      "citation": "SVs arbeidsprogram 2025–2029, kapittel 2.2 «Arbeid og velferd»",
+      "url": "https://www.sv.no/wp-content/uploads/2025/04/svs-arbeidsprogram-2025-29-bm.pdf"
+    },
+    "version": "0.2",
+    "added": "2026-05-27"
+  },
+  {
+    "id": "economy_sv_003",
+    "type": "position_knowledge",
+    "domain": "economy",
+    "associated_party": "sv",
+    "in_short": false,
+    "question_no": "Hva vil SV gjøre i boligpolitikken ifølge arbeidsprogrammet 2025–2029?",
+    "options": [
+      {
+        "id": "a",
+        "text_no": "Bygge opp en tredje boligsektor med ikke-kommersielle utleieboliger"
+      },
+      {
+        "id": "b",
+        "text_no": "Innføre et nasjonalt pristak på alle nye selveierboliger"
+      },
+      {
+        "id": "c",
+        "text_no": "Selge kommunale utleieboliger til leietakerne over ti år"
+      },
+      {
+        "id": "d",
+        "text_no": "Avvikle Husbanken og overlate boligfinansiering til private banker"
+      }
+    ],
+    "correct_answer": "a",
+    "explanation_no": "SV vil bygge opp en tredje boligsektor med ikke-kommersielle utleieboliger og prisregulerte selveier- og studentboliger, jf. arbeidsprogrammet 2025–2029, kapittel 1.5 «Alle skal ha et trygt hjem».",
+    "source": {
+      "type": "party_program",
+      "citation": "SVs arbeidsprogram 2025–2029, kapittel 1.5 «Alle skal ha et trygt hjem»",
+      "url": "https://www.sv.no/partiet/program/"
+    },
+    "version": "0.2",
+    "added": "2026-05-27"
+  },
+  {
+    "id": "foreign_policy_sv_001",
+    "type": "position_knowledge",
+    "domain": "foreign_policy",
+    "associated_party": "sv",
+    "in_short": false,
+    "question_no": "Hva er SVs standpunkt om FNs traktat om forbud mot atomvåpen i arbeidsprogrammet 2025–2029?",
+    "options": [
+      {
+        "id": "a",
+        "text_no": "Norge skal arbeide for å trekke seg fra Ikkespredningsavtalen (NPT)"
+      },
+      {
+        "id": "b",
+        "text_no": "Norge skal signere og ratifisere FNs traktat om forbud mot atomvåpen"
+      },
+      {
+        "id": "c",
+        "text_no": "Norge skal kun signere, ikke ratifisere, traktaten"
+      },
+      {
+        "id": "d",
+        "text_no": "Programmet tar ikke stilling til atomvåpenspørsmål"
+      }
+    ],
+    "correct_answer": "b",
+    "explanation_no": "SV vil arbeide for at Norge signerer og ratifiserer FNs traktat om forbud mot atomvåpen, og at Norge forblir en atomvåpenfri sone.",
+    "source": {
+      "type": "party_program",
+      "citation": "SVs arbeidsprogram 2025–2029, kapittel 1.10 «Fred og internasjonal solidaritet»",
+      "url": "https://www.sv.no/wp-content/uploads/2025/04/svs-arbeidsprogram-2025-29-bm.pdf"
+    },
+    "version": "0.2",
+    "added": "2026-05-27"
+  },
+  {
+    "id": "foreign_policy_sv_002",
+    "type": "position_knowledge",
+    "domain": "foreign_policy",
+    "associated_party": "sv",
+    "in_short": false,
+    "question_no": "Hva foreslår SV i arbeidsprogrammet 2025–2029 om norsk bistand?",
+    "options": [
+      {
+        "id": "a",
+        "text_no": "Bistand skal være maksimalt 0,7 prosent av BNI"
+      },
+      {
+        "id": "b",
+        "text_no": "Bistand skal være minst 1 prosent av BNI"
+      },
+      {
+        "id": "c",
+        "text_no": "Bistandsbudsjettet skal vedtas årlig uten fast mål"
+      },
+      {
+        "id": "d",
+        "text_no": "Norsk bistand skal innstilles"
+      }
+    ],
+    "correct_answer": "b",
+    "explanation_no": "SV vil at minst 1 prosent av brutto nasjonalinntekt (BNI) går til bistand, jf. arbeidsprogrammet 2025–2029.",
+    "source": {
+      "type": "party_program",
+      "citation": "SVs arbeidsprogram 2025–2029, kapittel 1.10 «Fred og internasjonal solidaritet»",
+      "url": "https://www.sv.no/wp-content/uploads/2025/04/svs-arbeidsprogram-2025-29-bm.pdf"
+    },
+    "version": "0.2",
+    "added": "2026-05-27"
+  },
+  {
+    "id": "healthcare_sv_001",
+    "type": "position_knowledge",
+    "domain": "healthcare",
+    "associated_party": "sv",
+    "in_short": true,
+    "question_no": "Hva foreslår SV i arbeidsprogrammet 2025–2029 om helseforetaksmodellen?",
+    "options": [
+      {
+        "id": "a",
+        "text_no": "Modellen skal videreføres uendret"
+      },
+      {
+        "id": "b",
+        "text_no": "Modellen skal styrkes med mer markedsstyring"
+      },
+      {
+        "id": "c",
+        "text_no": "Helseforetaksmodellen skal avvikles og erstattes med en demokratisk styringsmodell"
+      },
+      {
+        "id": "d",
+        "text_no": "Modellen skal beholdes, men toppledelsen skal velges direkte av folket"
+      }
+    ],
+    "correct_answer": "c",
+    "explanation_no": "SV vil avvikle helseforetaksmodellen og erstatte den med en demokratisk styringsmodell, jf. arbeidsprogrammet 2025–2029, kapittelet om sykehus.",
+    "source": {
+      "type": "party_program",
+      "citation": "SVs arbeidsprogram 2025–2029, kapittel 2.3 «Helse og omsorg»",
+      "url": "https://www.sv.no/wp-content/uploads/2025/04/svs-arbeidsprogram-2025-29-bm.pdf"
+    },
+    "version": "0.2",
+    "added": "2026-05-27"
+  },
+  {
+    "id": "healthcare_sv_002",
+    "type": "position_knowledge",
+    "domain": "healthcare",
+    "associated_party": "sv",
+    "in_short": false,
+    "question_no": "Hva foreslår SV i arbeidsprogrammet 2025–2029 om tannhelsetjenester?",
+    "options": [
+      {
+        "id": "a",
+        "text_no": "Tannhelse skal forbli en privat sektor"
+      },
+      {
+        "id": "b",
+        "text_no": "Nødvendig tannbehandling skal likestilles med andre helsetjenester gjennom en tannhelsereform"
+      },
+      {
+        "id": "c",
+        "text_no": "Bare barn under 12 år skal få gratis tannhelse"
+      },
+      {
+        "id": "d",
+        "text_no": "Tannhelsetjenester skal kun dekkes for personer over 65 år"
+      }
+    ],
+    "correct_answer": "b",
+    "explanation_no": "SV vil fortsette tannhelsereformen og likestille nødvendig tannbehandling med andre helsetjenester, samt bygge ut den offentlige tannhelsetjenesten.",
+    "source": {
+      "type": "party_program",
+      "citation": "SVs arbeidsprogram 2025–2029, kapittel 1.4 «Redd velferdsstaten» og kapittel 2.3",
+      "url": "https://www.sv.no/wp-content/uploads/2025/04/svs-arbeidsprogram-2025-29-bm.pdf"
+    },
+    "version": "0.2",
+    "added": "2026-05-27"
+  },
+  {
+    "id": "immigration_sv_001",
+    "type": "position_knowledge",
+    "domain": "immigration",
+    "associated_party": "sv",
+    "in_short": false,
+    "question_no": "Hvilket årlig nivå for overføringsflyktninger foreslår SV i arbeidsprogrammet 2025–2029?",
+    "options": [
+      {
+        "id": "a",
+        "text_no": "Ta imot 5000 overføringsflyktninger årlig slik FN anbefaler"
+      },
+      {
+        "id": "b",
+        "text_no": "Tilpasse antallet årlig etter ledig kapasitet i kommunene"
+      },
+      {
+        "id": "c",
+        "text_no": "Holde antallet lavt og knytte det til antall asylankomster"
+      },
+      {
+        "id": "d",
+        "text_no": "Prioritere kvoteflyktninger framfor behandling av asylsøknader"
+      }
+    ],
+    "correct_answer": "a",
+    "explanation_no": "SV vil ta imot 5000 overføringsflyktninger årlig, slik FN anbefaler, jf. arbeidsprogrammet 2025–2029, kapittel 2.6 «En rettferdig og human flyktning- og asylpolitikk».",
+    "source": {
+      "type": "party_program",
+      "citation": "SVs arbeidsprogram 2025–2029, kapittel 2.6 «En rettferdig og human flyktning- og asylpolitikk»",
+      "url": "https://www.sv.no/partiet/program/"
+    },
+    "version": "0.2",
+    "added": "2026-05-27"
+  },
+  {
+    "id": "foreign_policy_sp_001",
+    "type": "position_knowledge",
+    "domain": "foreign_policy",
+    "associated_party": "sp",
+    "in_short": true,
+    "question_no": "Hva er Senterpartiets standpunkt til norsk EU-medlemskap i programmet 2025–2029?",
+    "options": [
+      {
+        "id": "a",
+        "text_no": "Senterpartiet ønsker norsk EU-medlemskap"
+      },
+      {
+        "id": "b",
+        "text_no": "Senterpartiet vil ha folkeavstemning om EU-medlemskap i perioden"
+      },
+      {
+        "id": "c",
+        "text_no": "Senterpartiet er motstander av norsk EU-medlemskap"
+      },
+      {
+        "id": "d",
+        "text_no": "Programmet tar ikke stilling til EU-medlemskap"
+      }
+    ],
+    "correct_answer": "c",
+    "explanation_no": "Senterpartiet er motstander av norsk medlemskap i EU, og programmet uttrykker at partiet ser EU-medlemskap som inngrep i norsk folkestyre og selvråderett.",
+    "source": {
+      "type": "party_program",
+      "citation": "Senterpartiets prinsipp- og handlingsprogram 2025–2029, kapittel om EU og EØS",
+      "url": "https://www.senterpartiet.no/politikk/program-uttaler/Nytt%20prinsipp-%20og%20handlingsprogram%202025-2029"
+    },
+    "version": "0.2",
+    "added": "2026-05-27"
+  },
+  {
+    "id": "foreign_policy_sp_002",
+    "type": "position_knowledge",
+    "domain": "foreign_policy",
+    "associated_party": "sp",
+    "in_short": false,
+    "question_no": "Hva foreslår Senterpartiet i programmet 2025–2029 om EØS-avtalen?",
+    "options": [
+      {
+        "id": "a",
+        "text_no": "Avtalen skal videreføres uendret"
+      },
+      {
+        "id": "b",
+        "text_no": "Norge skal melde seg inn i EU"
+      },
+      {
+        "id": "c",
+        "text_no": "EØS-avtalen skal erstattes med handels- og samarbeidsavtaler etter reforhandlinger"
+      },
+      {
+        "id": "d",
+        "text_no": "Norge skal isolere seg fra EU og avvikle all handel"
+      }
+    ],
+    "correct_answer": "c",
+    "explanation_no": "Senterpartiet vil erstatte EØS-avtalen med handels- og samarbeidsavtaler med EU etter reforhandlinger, jf. partiprogrammet 2025–2029.",
+    "source": {
+      "type": "party_program",
+      "citation": "Senterpartiets prinsipp- og handlingsprogram 2025–2029, kapittel om EU og EØS",
+      "url": "https://www.senterpartiet.no/politikk/A-%C3%85/eu-og-eos"
+    },
+    "version": "0.2",
+    "added": "2026-05-27"
+  },
+  {
+    "id": "foreign_policy_sp_003",
+    "type": "position_knowledge",
+    "domain": "foreign_policy",
+    "associated_party": "sp",
+    "in_short": false,
+    "question_no": "Hva foreslår Senterpartiet om EØS-avtalen i prinsipp- og handlingsprogrammet 2025–2029?",
+    "options": [
+      {
+        "id": "a",
+        "text_no": "Erstatte EØS-avtalen med handels- og samarbeidsavtaler etter reforhandlinger"
+      },
+      {
+        "id": "b",
+        "text_no": "Si opp EØS-avtalen og erstatte den med en frihandelsavtale"
+      },
+      {
+        "id": "c",
+        "text_no": "Videreføre EØS-avtalen og bruke handlingsrommet fullt ut"
+      },
+      {
+        "id": "d",
+        "text_no": "Søke fullt EU-medlemskap som erstatning for EØS-avtalen"
+      }
+    ],
+    "correct_answer": "a",
+    "explanation_no": "Senterpartiet vil erstatte EØS-avtalen med handels- og samarbeidsavtaler med EU etter reforhandlinger, jf. prinsipp- og handlingsprogrammet 2025–2029, kapittelet «EU/EØS».",
+    "source": {
+      "type": "party_program",
+      "citation": "Senterpartiets prinsipp- og handlingsprogram 2025–2029, kapittel «EU/EØS»",
+      "url": "https://www.senterpartiet.no/politikk/program-uttaler/Nytt%20prinsipp-%20og%20handlingsprogram%202025-2029"
+    },
+    "version": "0.2",
+    "added": "2026-05-27"
+  },
+  {
+    "id": "immigration_sp_001",
+    "type": "position_knowledge",
+    "domain": "immigration",
+    "associated_party": "sp",
+    "in_short": false,
+    "question_no": "Hva foreslår Senterpartiet om plassering av asylmottak i prinsipp- og handlingsprogrammet 2025–2029?",
+    "options": [
+      {
+        "id": "a",
+        "text_no": "Asylmottak skal som hovedregel plasseres utenfor de store byene"
+      },
+      {
+        "id": "b",
+        "text_no": "Asylmottak skal samles i færre og større sentre i sentrale strøk"
+      },
+      {
+        "id": "c",
+        "text_no": "Asylmottak skal i hovedsak driftes av kommersielle aktører"
+      },
+      {
+        "id": "d",
+        "text_no": "Asylmottak skal legges til kommuner med størst arbeidskraftbehov"
+      }
+    ],
+    "correct_answer": "a",
+    "explanation_no": "Senterpartiet vil at asylmottak som hovedregel skal plasseres utenfor de store byene, jf. prinsipp- og handlingsprogrammet 2025–2029, kapittel 9 «Innvandring og integrering».",
+    "source": {
+      "type": "party_program",
+      "citation": "Senterpartiets prinsipp- og handlingsprogram 2025–2029, kapittel 9 «Innvandring og integrering»",
+      "url": "https://www.senterpartiet.no/politikk/stortingsvalgprogram-2025-29/9.innvandring-og-integrering-kontrollert-rettferdig-og-inkluderende"
+    },
+    "version": "0.2",
+    "added": "2026-05-27"
+  },
+  {
+    "id": "economy_r_001",
+    "type": "position_knowledge",
+    "domain": "economy",
+    "associated_party": "r",
+    "in_short": true,
+    "question_no": "Hva foreslår Rødt i arbeidsprogrammet 2025–2029 om inntektsskatt?",
+    "options": [
+      {
+        "id": "a",
+        "text_no": "Innføre en flat inntektsskatt for alle"
+      },
+      {
+        "id": "b",
+        "text_no": "Mer progressiv inntektsskatt: økt skatt på høye inntekter, kutt for de med lavest inntekt"
+      },
+      {
+        "id": "c",
+        "text_no": "Avskaffe inntektsskatten og innføre kun forbruksskatter"
+      },
+      {
+        "id": "d",
+        "text_no": "Holde inntektsskatten uendret for alle grupper"
+      }
+    ],
+    "correct_answer": "b",
+    "explanation_no": "Rødt vil ha en mer progressiv inntektsskatt, med økt skatt på høye inntekter, og kutte skattene for de som tjener minst, jf. arbeidsprogrammet 2025–2029.",
+    "source": {
+      "type": "party_program",
+      "citation": "Rødts arbeidsprogram 2025–2029, kapittel om skatt",
+      "url": "https://roedt.no/arbeidsprogram"
+    },
+    "version": "0.2",
+    "added": "2026-05-27"
+  },
+  {
+    "id": "foreign_policy_r_001",
+    "type": "position_knowledge",
+    "domain": "foreign_policy",
+    "associated_party": "r",
+    "in_short": false,
+    "question_no": "Hva er Rødts posisjon på Norges NATO-medlemskap i arbeidsprogrammet 2025–2029?",
+    "options": [
+      {
+        "id": "a",
+        "text_no": "Melde Norge ut av NATO"
+      },
+      {
+        "id": "b",
+        "text_no": "Bli i NATO, men reservere seg mot atomvåpenstrategien"
+      },
+      {
+        "id": "c",
+        "text_no": "Bli i NATO og styrke den europeiske pilaren i alliansen"
+      },
+      {
+        "id": "d",
+        "text_no": "Erstatte NATO med en nordisk forsvarsallianse innenfor alliansen"
+      }
+    ],
+    "correct_answer": "a",
+    "explanation_no": "Rødt vil melde Norge ut av NATO og i stedet arbeide for forsvarsallianser med andre demokratiske land i Norges geografiske nærhet, jf. arbeidsprogrammet 2025–2029, kapittelet om utenriks- og sikkerhetspolitikk.",
+    "source": {
+      "type": "party_program",
+      "citation": "Rødts arbeidsprogram 2025–2029, kapittelet om utenriks- og sikkerhetspolitikk",
+      "url": "https://roedt.no/arbeidsprogram"
+    },
+    "version": "0.2",
+    "added": "2026-05-27"
+  },
+  {
+    "id": "immigration_r_001",
+    "type": "position_knowledge",
+    "domain": "immigration",
+    "associated_party": "r",
+    "in_short": false,
+    "question_no": "Hva foreslår Rødt om Norges tilknytning til EUs grense- og asylsamarbeid i arbeidsprogrammet 2025–2029?",
+    "options": [
+      {
+        "id": "a",
+        "text_no": "Trekke Norge ut av Schengen-avtalen og Dublinkonvensjonen"
+      },
+      {
+        "id": "b",
+        "text_no": "Reforhandle Schengen-tilknytningen for å styrke grensekontrollen"
+      },
+      {
+        "id": "c",
+        "text_no": "Slutte Norge til EUs solidaritetsmekanisme for asylsøkere"
+      },
+      {
+        "id": "d",
+        "text_no": "Behandle asylsøknader i mottakssentre utenfor Europa"
+      }
+    ],
+    "correct_answer": "a",
+    "explanation_no": "Rødt vil trekke Norge ut av både Schengen-avtalen og Dublinkonvensjonen, jf. arbeidsprogrammet 2025–2029, kapittelet «Flyktninger, asyl og innvandring».",
+    "source": {
+      "type": "party_program",
+      "citation": "Rødts arbeidsprogram 2025–2029, kapittel «Flyktninger, asyl og innvandring»",
+      "url": "https://roedt.no/arbeidsprogram"
+    },
+    "version": "0.2",
+    "added": "2026-05-27"
+  },
+  {
+    "id": "climate_mdg_001",
+    "type": "position_knowledge",
+    "domain": "climate",
+    "associated_party": "mdg",
+    "in_short": true,
+    "question_no": "Hva foreslår Miljøpartiet De Grønne om norsk olje- og gassvirksomhet?",
+    "options": [
+      {
+        "id": "a",
+        "text_no": "Olje- og gassvirksomheten skal trappes opp"
+      },
+      {
+        "id": "b",
+        "text_no": "Olje- og gassvirksomheten skal fases ut, siste felter stengt innen 2040"
+      },
+      {
+        "id": "c",
+        "text_no": "Det skal åpnes nye letefelt i Barentshavet"
+      },
+      {
+        "id": "d",
+        "text_no": "Programmet tar ikke stilling til olje- og gassvirksomhetens framtid"
+      }
+    ],
+    "correct_answer": "b",
+    "explanation_no": "MDG vil at Stortinget skal innføre et nasjonalt mål om avvikling av norsk olje og gass innen 2040, jf. landsmøteresolusjonen «Utfasing av olje og omstilling til grønn økonomi» (LM24); arbeidsprogrammet 2025–2029 beskriver utfasingsplanen for sluttfasen der de mest utslippsintensive feltene fases ut først.",
+    "source": {
+      "type": "official_document",
+      "citation": "MDGs landsmøteresolusjon LM24 «Utfasing av olje og omstilling til grønn økonomi»; arbeidsprogrammet 2025–2029, kapittel 1.1 og 3.1",
+      "url": "https://mdg.no/oljeplan"
+    },
+    "version": "0.2",
+    "added": "2026-05-27"
+  },
+  {
+    "id": "climate_mdg_002",
+    "type": "position_knowledge",
+    "domain": "climate",
+    "associated_party": "mdg",
+    "in_short": false,
+    "question_no": "Hva er MDGs uttalte mål for grønne jobber i forbindelse med oljeutfasing?",
+    "options": [
+      {
+        "id": "a",
+        "text_no": "50 000 grønne jobber innen 2030"
+      },
+      {
+        "id": "b",
+        "text_no": "150 000 grønne jobber innen blant annet havvind og grønn skipsfart"
+      },
+      {
+        "id": "c",
+        "text_no": "Det skal ikke skapes nye jobber, men kun fokuseres på utfasing"
+      },
+      {
+        "id": "d",
+        "text_no": "Et tallfestet mål er ikke oppgitt i programmet"
+      }
+    ],
+    "correct_answer": "b",
+    "explanation_no": "MDG ønsker å satse på en aktiv næringspolitikk for å sikre 150 000 grønne jobber innen havvind, grønn skipsfart og andre grønne næringer, jf. partiets utfasingsplan og program.",
+    "source": {
+      "type": "party_program",
+      "citation": "MDG: Ja til trygg oljeutfasing og et grønt næringsliv (partiprogram og veikart)",
+      "url": "https://mdg.no/politikk/utfasing"
+    },
+    "version": "0.2",
+    "added": "2026-05-27"
+  },
+  {
+    "id": "climate_mdg_003",
+    "type": "position_knowledge",
+    "domain": "climate",
+    "associated_party": "mdg",
+    "in_short": false,
+    "question_no": "Hva er Miljøpartiet De Grønnes langsiktige mål for kjøttforbruk i arbeidsprogrammet 2025–2029?",
+    "options": [
+      {
+        "id": "a",
+        "text_no": "Halvere kjøttforbruket som langsiktig mål"
+      },
+      {
+        "id": "b",
+        "text_no": "Holde forbruket stabilt og heve selvforsyningsgraden"
+      },
+      {
+        "id": "c",
+        "text_no": "Vri forbruket mot norskprodusert kjøtt gjennom tollvern"
+      },
+      {
+        "id": "d",
+        "text_no": "Erstatte momsen på kjøtt med en avgift etter klimaavtrykk"
+      }
+    ],
+    "correct_answer": "a",
+    "explanation_no": "MDG har som langsiktig mål å halvere kjøttforbruket av hensyn til selvforsyning, dyrevelferd, folkehelse og klima, jf. arbeidsprogrammet 2025–2029, kapittel 1.7 «Dyrevern og dyrevelferd».",
+    "source": {
+      "type": "party_program",
+      "citation": "MDGs arbeidsprogram 2025–2029, kapittel 1.7 «Dyrevern og dyrevelferd»",
+      "url": "https://mdg.no/_service/505809/download/id/1506077/name/MDGs+arbeidsprogram+2025-2029.pdf"
+    },
+    "version": "0.2",
+    "added": "2026-05-27"
+  },
+  {
+    "id": "climate_mdg_004",
+    "type": "position_knowledge",
+    "domain": "climate",
+    "associated_party": "mdg",
+    "in_short": false,
+    "question_no": "Hvilket arealmål for Norge foreslår Miljøpartiet De Grønne i arbeidsprogrammet 2025–2029?",
+    "options": [
+      {
+        "id": "a",
+        "text_no": "Lovfeste at Norge skal være arealnøytralt innen 2030"
+      },
+      {
+        "id": "b",
+        "text_no": "Verne minst ti prosent av skogen innen 2030"
+      },
+      {
+        "id": "c",
+        "text_no": "Innføre et nasjonalt forbud mot nedbygging av dyrket mark"
+      },
+      {
+        "id": "d",
+        "text_no": "Overlate arealforvaltningen til kommunale folkeavstemninger"
+      }
+    ],
+    "correct_answer": "a",
+    "explanation_no": "MDG vil lovfeste at Norge skal være arealnøytralt innen 2030 og jevnlig utarbeide et nasjonalt arealbudsjett, jf. arbeidsprogrammet 2025–2029, kapittel 1.2 «Naturen på land».",
+    "source": {
+      "type": "party_program",
+      "citation": "MDGs arbeidsprogram 2025–2029, kapittel 1.2 «Naturen på land»",
+      "url": "https://mdg.no/_service/505809/download/id/1506077/name/MDGs+arbeidsprogram+2025-2029.pdf"
+    },
+    "version": "0.2",
+    "added": "2026-05-27"
+  },
+  {
+    "id": "foreign_policy_mdg_001",
+    "type": "position_knowledge",
+    "domain": "foreign_policy",
+    "associated_party": "mdg",
+    "in_short": false,
+    "question_no": "Hva er MDGs uttalte standpunkt om regjeringssamarbeid i 2025-perioden?",
+    "options": [
+      {
+        "id": "a",
+        "text_no": "MDG utelukker samarbeid med alle partier"
+      },
+      {
+        "id": "b",
+        "text_no": "MDG utelukker regjeringssamarbeid med Fremskrittspartiet"
+      },
+      {
+        "id": "c",
+        "text_no": "MDG vil kun samarbeide med Arbeiderpartiet"
+      },
+      {
+        "id": "d",
+        "text_no": "MDG er forpliktet til samarbeid på venstresiden"
+      }
+    ],
+    "correct_answer": "b",
+    "explanation_no": "MDG utelukker regjeringssamarbeid med FrP, jf. landsstyrevedtaket «Samarbeid før og etter 2025-valget».",
+    "source": {
+      "type": "official_document",
+      "citation": "MDGs landsstyrevedtak om samarbeid, mars 2024",
+      "url": "https://mdg.no/politikk/resolusjoner/vedtak/article/1769575"
+    },
+    "version": "0.2",
+    "added": "2026-05-27"
+  },
+  {
+    "id": "immigration_mdg_001",
+    "type": "position_knowledge",
+    "domain": "immigration",
+    "associated_party": "mdg",
+    "in_short": false,
+    "question_no": "Hva foreslår Miljøpartiet De Grønne om papirløse migranter i arbeidsprogrammet 2025–2029?",
+    "options": [
+      {
+        "id": "a",
+        "text_no": "Gi amnesti til papirløse voksne etter sju års opphold i Norge"
+      },
+      {
+        "id": "b",
+        "text_no": "Returnere papirløse migranter innen tre måneder etter avslag"
+      },
+      {
+        "id": "c",
+        "text_no": "Gi arbeidstillatelse til alle papirløse fra første dag"
+      },
+      {
+        "id": "d",
+        "text_no": "Tilby papirløse frivillig retur med økonomisk støtte"
+      }
+    ],
+    "correct_answer": "a",
+    "explanation_no": "MDG vil gi amnesti til papirløse voksne etter sju års opphold i Norge, til papirløse voksne som ankom som mindreårige etter fire år, og til papirløse barn etter to år, jf. arbeidsprogrammet 2025–2029, kapittel 7.3 «Asyl- og flyktningpolitikk».",
+    "source": {
+      "type": "party_program",
+      "citation": "MDGs arbeidsprogram 2025–2029, kapittel 7.3 «Asyl- og flyktningpolitikk»",
+      "url": "https://mdg.no/_service/505809/download/id/1506077/name/MDGs+arbeidsprogram+2025-2029.pdf"
+    },
+    "version": "0.2",
+    "added": "2026-05-27"
+  },
+  {
+    "id": "economy_krf_001",
+    "type": "position_knowledge",
+    "domain": "economy",
+    "associated_party": "krf",
+    "in_short": false,
+    "question_no": "Hva foreslår Kristelig Folkeparti om foreldrepermisjonens samlede lengde i stortingsprogrammet 2025–2029?",
+    "options": [
+      {
+        "id": "a",
+        "text_no": "Utvide foreldrepermisjonen til totalt 53 uker"
+      },
+      {
+        "id": "b",
+        "text_no": "Beholde dagens permisjon og øke kompensasjonsgraden"
+      },
+      {
+        "id": "c",
+        "text_no": "Redusere permisjonen og øke kontantstøtten tilsvarende"
+      },
+      {
+        "id": "d",
+        "text_no": "Differensiere permisjonen etter antall barn i familien"
+      }
+    ],
+    "correct_answer": "a",
+    "explanation_no": "KrF vil utvide foreldrepermisjonen med fire uker, til totalt 53 uker, jf. stortingsprogrammet 2025–2029, kapittelet «Familie og oppvekst».",
+    "source": {
+      "type": "party_program",
+      "citation": "KrFs stortingsprogram 2025–2029, kapittel «Familie og oppvekst»",
+      "url": "https://krf.no/content/uploads/2020/09/Partiprogram-2025-2029.pdf"
+    },
+    "version": "0.2",
+    "added": "2026-05-27"
+  },
+  {
+    "id": "education_krf_002",
+    "type": "position_knowledge",
+    "domain": "education",
+    "associated_party": "krf",
+    "in_short": false,
+    "question_no": "Hva foreslår Kristelig Folkeparti om statlig tilskudd til friskoler i stortingsprogrammet 2025–2029?",
+    "options": [
+      {
+        "id": "a",
+        "text_no": "Øke tilskuddssatsen til 90 prosent av kostnaden per elev"
+      },
+      {
+        "id": "b",
+        "text_no": "Avvikle tilskuddet og kreve at friskoler er selvfinansierte"
+      },
+      {
+        "id": "c",
+        "text_no": "Gi friskoler full statlig finansiering på linje med offentlige"
+      },
+      {
+        "id": "d",
+        "text_no": "Differensiere tilskuddet etter foreldrenes samlede inntektsnivå"
+      }
+    ],
+    "correct_answer": "a",
+    "explanation_no": "KrF vil øke statsstøtten til friskolene slik at tilskuddssatsen blir 90 prosent av driftsutgiftene per elev i den offentlige skolen, jf. stortingsprogrammet 2025–2029, kapittelet «Friskoler».",
+    "source": {
+      "type": "party_program",
+      "citation": "KrFs stortingsprogram 2025–2029, kapittel «Friskoler»",
+      "url": "https://krf.no/content/uploads/2020/09/Partiprogram-2025-2029.pdf"
+    },
+    "version": "0.2",
+    "added": "2026-05-27"
+  },
+  {
+    "id": "healthcare_krf_001",
+    "type": "position_knowledge",
+    "domain": "healthcare",
+    "associated_party": "krf",
+    "in_short": true,
+    "question_no": "Hva er KrFs standpunkt om abortgrensen i partiprogrammet 2025–2029?",
+    "options": [
+      {
+        "id": "a",
+        "text_no": "Heve grensen for selvbestemt abort til uke 22"
+      },
+      {
+        "id": "b",
+        "text_no": "Reversere utvidelsen av grensen for selvbestemt abort fra 2024"
+      },
+      {
+        "id": "c",
+        "text_no": "Beholde gjeldende grense på uke 18"
+      },
+      {
+        "id": "d",
+        "text_no": "Programmet tar ikke stilling til abortloven"
+      }
+    ],
+    "correct_answer": "b",
+    "explanation_no": "KrF vil reversere utvidelsen av grensen for fri abort som ble vedtatt høsten 2024, jf. partiprogrammet 2025–2029.",
+    "source": {
+      "type": "party_program",
+      "citation": "KrFs stortingsprogram 2025–2029, kapittel om menneskeverd og helse",
+      "url": "https://krf.no/politikk/politisk-program/"
+    },
+    "version": "0.2",
+    "added": "2026-05-27"
+  },
+  {
+    "id": "immigration_krf_001",
+    "type": "position_knowledge",
+    "domain": "immigration",
+    "associated_party": "krf",
+    "in_short": false,
+    "question_no": "Hva foreslår Kristelig Folkeparti om uttak av kvoteflyktninger i stortingsprogrammet 2025–2029?",
+    "options": [
+      {
+        "id": "a",
+        "text_no": "Ta imot kvoteflyktninger i samsvar med FNs anbefalinger"
+      },
+      {
+        "id": "b",
+        "text_no": "Holde antallet kvoteflyktninger lavt i årene framover"
+      },
+      {
+        "id": "c",
+        "text_no": "Ta imot 5000 overføringsflyktninger årlig"
+      },
+      {
+        "id": "d",
+        "text_no": "Avvikle kvoteordningen til fordel for hjelp i nærområdene"
+      }
+    ],
+    "correct_answer": "a",
+    "explanation_no": "KrF vil at Norge skal ta imot antall kvoteflyktninger i samsvar med anbefalingene fra FNs høykommissær for flyktninger, jf. stortingsprogrammet 2025–2029, kapittelet «Asyl, innvandring og integrering».",
+    "source": {
+      "type": "party_program",
+      "citation": "KrFs stortingsprogram 2025–2029, kapittel «Asyl, innvandring og integrering», avsnitt «Mennesker på flukt»",
+      "url": "https://krf.no/content/uploads/2020/09/Partiprogram-2025-2029.pdf"
+    },
+    "version": "0.2",
+    "added": "2026-05-27"
+  },
+  {
+    "id": "climate_v_001",
+    "type": "position_knowledge",
+    "domain": "climate",
+    "associated_party": "v",
+    "in_short": false,
+    "question_no": "Hva foreslår Venstre om CO2-avgiften i stortingsvalgprogrammet 2025–2029?",
+    "options": [
+      {
+        "id": "a",
+        "text_no": "CO2-avgiften skal avvikles"
+      },
+      {
+        "id": "b",
+        "text_no": "CO2-avgiften skal trappes opp til 3000 kroner innen 2030"
+      },
+      {
+        "id": "c",
+        "text_no": "CO2-avgiften skal kun gjelde tungtransport"
+      },
+      {
+        "id": "d",
+        "text_no": "CO2-avgiften skal halveres"
+      }
+    ],
+    "correct_answer": "b",
+    "explanation_no": "Venstre vil trappe opp CO2-avgiften til 3000 kroner innen 2030, jf. partiprogrammet 2025–2029, kapittel «Skatt».",
+    "source": {
+      "type": "party_program",
+      "citation": "Venstres stortingsvalgprogram 2025–2029, kapittel «Skatt»",
+      "url": "https://www.venstre.no/politikk/partiprogram/program-2025-2029/"
+    },
+    "version": "0.2",
+    "added": "2026-05-27"
+  },
+  {
+    "id": "economy_v_001",
+    "type": "position_knowledge",
+    "domain": "economy",
+    "associated_party": "v",
+    "in_short": false,
+    "question_no": "Hva foreslår Venstre om overvåkingsbasert reklame i stortingsvalgprogrammet 2025–2029?",
+    "options": [
+      {
+        "id": "a",
+        "text_no": "Innføre forbud mot reklame basert på sporing og profilering"
+      },
+      {
+        "id": "b",
+        "text_no": "Innføre en frivillig merkeordning for selskapers datainnsamling"
+      },
+      {
+        "id": "c",
+        "text_no": "Pålegge selskaper å betale brukerne for innsamlede persondata"
+      },
+      {
+        "id": "d",
+        "text_no": "Overføre tilsynet med persondata fra Datatilsynet til Forbrukerrådet"
+      }
+    ],
+    "correct_answer": "a",
+    "explanation_no": "Venstre vil innføre et forbud mot reklame som er basert på masseovervåking, sporing og profilering av enkeltpersoner, jf. stortingsvalgprogrammet 2025–2029, kapittelet «Regulering og personvern».",
+    "source": {
+      "type": "party_program",
+      "citation": "Venstres stortingsvalgprogram 2025–2029, kapittel «Regulering og personvern»",
+      "url": "https://www.venstre.no/politikk/partiprogram/program-2025-2029/"
+    },
+    "version": "0.2",
+    "added": "2026-05-27"
+  },
+  {
+    "id": "foreign_policy_v_001",
+    "type": "position_knowledge",
+    "domain": "foreign_policy",
+    "associated_party": "v",
+    "in_short": true,
+    "question_no": "Hva er Venstres standpunkt til norsk EU-medlemskap i stortingsvalgprogrammet 2025–2029?",
+    "options": [
+      {
+        "id": "a",
+        "text_no": "Norge bør forbli utenfor EU, basert på dagens EØS-avtale"
+      },
+      {
+        "id": "b",
+        "text_no": "Norge skal melde seg inn i EU, med folkeavstemning som beslutningspunkt"
+      },
+      {
+        "id": "c",
+        "text_no": "Norge bør melde seg ut av EØS-avtalen"
+      },
+      {
+        "id": "d",
+        "text_no": "Programmet tar ikke stilling til EU-medlemskap"
+      }
+    ],
+    "correct_answer": "b",
+    "explanation_no": "Venstre vil at Norge skal melde seg inn i EU, og at forberedende arbeid mot en folkeavstemning starter raskest mulig, jf. partiprogrammet 2025–2029, kapittel «Europa».",
+    "source": {
+      "type": "party_program",
+      "citation": "Venstres stortingsvalgprogram 2025–2029, kapittel «Europa»",
+      "url": "https://www.venstre.no/politikk/partiprogram/program-2025-2029/"
+    },
+    "version": "0.2",
+    "added": "2026-05-27"
+  },
+  {
+    "id": "immigration_v_001",
+    "type": "position_knowledge",
+    "domain": "immigration",
+    "associated_party": "v",
+    "in_short": false,
+    "question_no": "Hva foreslår Venstre om tilbakekall av statsborgerskap i stortingsvalgprogrammet 2025–2029?",
+    "options": [
+      {
+        "id": "a",
+        "text_no": "Lovfeste en foreldelsesfrist på ti år for tilbakekall"
+      },
+      {
+        "id": "b",
+        "text_no": "Innføre automatisk tilbakekall ved alvorlig kriminalitet"
+      },
+      {
+        "id": "c",
+        "text_no": "Fjerne adgangen til å tilbakekalle statsborgerskap helt"
+      },
+      {
+        "id": "d",
+        "text_no": "Lovfeste en foreldelsesfrist på fem år for tilbakekall"
+      }
+    ],
+    "correct_answer": "a",
+    "explanation_no": "Venstre vil lovfeste en foreldelsesfrist på 10 år for tilbakekall av statsborgerskap, jf. stortingsvalgprogrammet 2025–2029, kapittelet «Mennesker på flukt».",
+    "source": {
+      "type": "party_program",
+      "citation": "Venstres stortingsvalgprogram 2025–2029, kapittel «Mennesker på flukt»",
+      "url": "https://www.venstre.no/politikk/partiprogram/program-2025-2029/"
+    },
+    "version": "0.2",
+    "added": "2026-05-27"
+  }
+]
